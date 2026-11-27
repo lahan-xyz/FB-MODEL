@@ -1,0 +1,1615 @@
+{
+  "meta": {
+    "generated_at": "2026-11-27T21:39:58",
+    "half_life_days": 365.0,
+    "n_train": 7380,
+    "n_teams": 74,
+    "n_fixtures": 38,
+    "leagues": [
+      "Eliteserien",
+      "Eredivisie",
+      "SwissSuperLeague"
+    ],
+    "source": "live"
+  },
+  "predictions": [
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-28",
+      "time": "16:00",
+      "home_team": "Bodo/Glimt",
+      "away_team": "KFUM Oslo",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.278,
+        "away": 0.882
+      },
+      "match_probs": {
+        "home": 0.6852,
+        "draw": 0.1874,
+        "away": 0.1274
+      },
+      "over_25": 0.6116,
+      "btts": 0.529,
+      "top_scorelines": [
+        {
+          "score": "2-0",
+          "prob": 0.1101
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0971
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0937
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0882
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0836
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-28",
+      "time": "18:00",
+      "home_team": "Rosenborg",
+      "away_team": "Molde",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.641,
+        "away": 1.533
+      },
+      "match_probs": {
+        "home": 0.402,
+        "draw": 0.2424,
+        "away": 0.3556
+      },
+      "over_25": 0.6146,
+      "btts": 0.6358,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1089
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0864
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0807
+        },
+        {
+          "score": "2-2",
+          "prob": 0.0662
+        },
+        {
+          "score": "1-0",
+          "prob": 0.065
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-29",
+      "time": "14:30",
+      "home_team": "Fredrikstad",
+      "away_team": "Aalesund",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.074,
+        "away": 0.55
+      },
+      "match_probs": {
+        "home": 0.7289,
+        "draw": 0.1878,
+        "away": 0.0833
+      },
+      "over_25": 0.4875,
+      "btts": 0.3726,
+      "top_scorelines": [
+        {
+          "score": "2-0",
+          "prob": 0.156
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1476
+        },
+        {
+          "score": "3-0",
+          "prob": 0.1078
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0858
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0856
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-29",
+      "time": "14:30",
+      "home_team": "Stabaek",
+      "away_team": "Odd",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.278,
+        "away": 1.088
+      },
+      "match_probs": {
+        "home": 0.4031,
+        "draw": 0.2865,
+        "away": 0.3104
+      },
+      "over_25": 0.4216,
+      "btts": 0.4831,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1351
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1153
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0984
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0975
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0834
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-29",
+      "time": "17:00",
+      "home_team": "Brann",
+      "away_team": "Kristiansund",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.321,
+        "away": 0.884
+      },
+      "match_probs": {
+        "home": 0.6926,
+        "draw": 0.1834,
+        "away": 0.1241
+      },
+      "over_25": 0.6212,
+      "btts": 0.5323,
+      "top_scorelines": [
+        {
+          "score": "2-0",
+          "prob": 0.1092
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0966
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0912
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0861
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0845
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-29",
+      "time": "17:00",
+      "home_team": "Sandefjord",
+      "away_team": "Tromso",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.521,
+        "away": 1.307
+      },
+      "match_probs": {
+        "home": 0.4193,
+        "draw": 0.258,
+        "away": 0.3228
+      },
+      "over_25": 0.5373,
+      "btts": 0.5742,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1217
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0894
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0858
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0768
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0731
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-29",
+      "time": "17:00",
+      "home_team": "Start",
+      "away_team": "Sarpsborg 08",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.364,
+        "away": 1.793
+      },
+      "match_probs": {
+        "home": 0.2897,
+        "draw": 0.2378,
+        "away": 0.4725
+      },
+      "over_25": 0.611,
+      "btts": 0.6241,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1077
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0933
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0726
+        },
+        {
+          "score": "2-1",
+          "prob": 0.071
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0684
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-29",
+      "time": "19:15",
+      "home_team": "Viking",
+      "away_team": "Valerenga",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.71,
+        "away": 1.273
+      },
+      "match_probs": {
+        "home": 0.6753,
+        "draw": 0.1694,
+        "away": 0.1553
+      },
+      "over_25": 0.7594,
+      "btts": 0.6744,
+      "top_scorelines": [
+        {
+          "score": "2-1",
+          "prob": 0.0871
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0787
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0684
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0665
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0618
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "home_team": "Lillestrom",
+      "away_team": "HamKam",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.381,
+        "away": 1.303
+      },
+      "match_probs": {
+        "home": 0.3844,
+        "draw": 0.2675,
+        "away": 0.3482
+      },
+      "over_25": 0.5023,
+      "btts": 0.5495,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1272
+        },
+        {
+          "score": "1-0",
+          "prob": 0.09
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0849
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0847
+        },
+        {
+          "score": "1-2",
+          "prob": 0.08
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "home_team": "Molde",
+      "away_team": "Viking",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.926,
+        "away": 1.737
+      },
+      "match_probs": {
+        "home": 0.4266,
+        "draw": 0.2224,
+        "away": 0.3511
+      },
+      "over_25": 0.7082,
+      "btts": 0.7069,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.0888
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0826
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0746
+        },
+        {
+          "score": "2-2",
+          "prob": 0.0718
+        },
+        {
+          "score": "3-1",
+          "prob": 0.053
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-12-05",
+      "time": "16:00",
+      "home_team": "Aalesund",
+      "away_team": "Bodo/Glimt",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 0.695,
+        "away": 3.277
+      },
+      "match_probs": {
+        "home": 0.0447,
+        "draw": 0.0963,
+        "away": 0.859
+      },
+      "over_25": 0.7579,
+      "btts": 0.4837,
+      "top_scorelines": [
+        {
+          "score": "0-3",
+          "prob": 0.1104
+        },
+        {
+          "score": "0-2",
+          "prob": 0.1011
+        },
+        {
+          "score": "0-4",
+          "prob": 0.0905
+        },
+        {
+          "score": "1-3",
+          "prob": 0.0768
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0703
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "home_team": "Valerenga",
+      "away_team": "Rosenborg",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.659,
+        "away": 1.563
+      },
+      "match_probs": {
+        "home": 0.4003,
+        "draw": 0.2403,
+        "away": 0.3594
+      },
+      "over_25": 0.6247,
+      "btts": 0.6437,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.107
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0858
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0808
+        },
+        {
+          "score": "2-2",
+          "prob": 0.067
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0625
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-12-06",
+      "time": "14:30",
+      "home_team": "Sarpsborg 08",
+      "away_team": "Brann",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.596,
+        "away": 1.87
+      },
+      "match_probs": {
+        "home": 0.3293,
+        "draw": 0.2285,
+        "away": 0.4421
+      },
+      "over_25": 0.6728,
+      "btts": 0.6777,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.0965
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0872
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0744
+        },
+        {
+          "score": "2-2",
+          "prob": 0.0696
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0552
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "home_team": "KFUM Oslo",
+      "away_team": "Fredrikstad",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.141,
+        "away": 0.88
+      },
+      "match_probs": {
+        "home": 0.4117,
+        "draw": 0.3122,
+        "away": 0.2761
+      },
+      "over_25": 0.3292,
+      "btts": 0.4031,
+      "top_scorelines": [
+        {
+          "score": "1-0",
+          "prob": 0.1465
+        },
+        {
+          "score": "1-1",
+          "prob": 0.1377
+        },
+        {
+          "score": "0-0",
+          "prob": 0.1371
+        },
+        {
+          "score": "0-1",
+          "prob": 0.1119
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0862
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "home_team": "Kristiansund",
+      "away_team": "Lillestrom",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.559,
+        "away": 1.28
+      },
+      "match_probs": {
+        "home": 0.4344,
+        "draw": 0.2563,
+        "away": 0.3093
+      },
+      "over_25": 0.5398,
+      "btts": 0.5742,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1208
+        },
+        {
+          "score": "2-1",
+          "prob": 0.091
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0871
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0747
+        },
+        {
+          "score": "2-0",
+          "prob": 0.071
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "home_team": "Tromso",
+      "away_team": "Start",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.027,
+        "away": 0.817
+      },
+      "match_probs": {
+        "home": 0.6524,
+        "draw": 0.2094,
+        "away": 0.1382
+      },
+      "over_25": 0.5409,
+      "btts": 0.488,
+      "top_scorelines": [
+        {
+          "score": "2-0",
+          "prob": 0.1196
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1146
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0997
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0977
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0808
+        }
+      ]
+    },
+    {
+      "league": "Eliteserien",
+      "div": "Eliteserien",
+      "date": "2026-12-06",
+      "time": "19:15",
+      "home_team": "HamKam",
+      "away_team": "Sandefjord",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.435,
+        "away": 1.269
+      },
+      "match_probs": {
+        "home": 0.4053,
+        "draw": 0.2655,
+        "away": 0.3292
+      },
+      "over_25": 0.5073,
+      "btts": 0.552,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1262
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0918
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0874
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0807
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0774
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-27",
+      "time": "19:00",
+      "home_team": "Groningen",
+      "away_team": "Willem II",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.463,
+        "away": 0.956
+      },
+      "match_probs": {
+        "home": 0.4846,
+        "draw": 0.2731,
+        "away": 0.2423
+      },
+      "over_25": 0.4354,
+      "btts": 0.4776,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1288
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1258
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0952
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0933
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0911
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-28",
+      "time": "15:30",
+      "home_team": "Excelsior",
+      "away_team": "Telstar",
+      "unseen_teams": [
+        "Telstar"
+      ],
+      "expected_goals": {
+        "home": 1.256,
+        "away": 1.54
+      },
+      "match_probs": {
+        "home": 0.3066,
+        "draw": 0.2584,
+        "away": 0.4351
+      },
+      "over_25": 0.5298,
+      "btts": 0.5662,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1222
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0909
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0898
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0742
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0725
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-28",
+      "time": "17:45",
+      "home_team": "PSV Eindhoven",
+      "away_team": "Go Ahead Eagles",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 3.295,
+        "away": 0.946
+      },
+      "match_probs": {
+        "home": 0.8186,
+        "draw": 0.1121,
+        "away": 0.0692
+      },
+      "over_25": 0.7951,
+      "btts": 0.5905,
+      "top_scorelines": [
+        {
+          "score": "3-0",
+          "prob": 0.0858
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0812
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0781
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0739
+        },
+        {
+          "score": "4-0",
+          "prob": 0.0707
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-28",
+      "time": "20:00",
+      "home_team": "Cambuur",
+      "away_team": "Sparta Rotterdam",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 0.967,
+        "away": 1.57
+      },
+      "match_probs": {
+        "home": 0.2285,
+        "draw": 0.2617,
+        "away": 0.5098
+      },
+      "over_25": 0.4656,
+      "btts": 0.495,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1243
+        },
+        {
+          "score": "0-1",
+          "prob": 0.12
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0975
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0943
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0833
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-29",
+      "time": "11:15",
+      "home_team": "Den Haag",
+      "away_team": "Utrecht",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 0.764,
+        "away": 2.134
+      },
+      "match_probs": {
+        "home": 0.1182,
+        "draw": 0.1954,
+        "away": 0.6864
+      },
+      "over_25": 0.5535,
+      "btts": 0.4742,
+      "top_scorelines": [
+        {
+          "score": "0-2",
+          "prob": 0.1255
+        },
+        {
+          "score": "0-1",
+          "prob": 0.1145
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0959
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0931
+        },
+        {
+          "score": "0-3",
+          "prob": 0.0893
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-29",
+      "time": "13:30",
+      "home_team": "Feyenoord",
+      "away_team": "Ajax",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.026,
+        "away": 1.24
+      },
+      "match_probs": {
+        "home": 0.5523,
+        "draw": 0.2207,
+        "away": 0.2271
+      },
+      "over_25": 0.6338,
+      "btts": 0.6204,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.0992
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0971
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0783
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0739
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0656
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-29",
+      "time": "13:30",
+      "home_team": "For Sittard",
+      "away_team": "Heerenveen",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.378,
+        "away": 1.249
+      },
+      "match_probs": {
+        "home": 0.3949,
+        "draw": 0.2704,
+        "away": 0.3346
+      },
+      "over_25": 0.4882,
+      "btts": 0.5377,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1288
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0953
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0859
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0857
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0777
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-29",
+      "time": "15:45",
+      "home_team": "Zwolle",
+      "away_team": "AZ Alkmaar",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.078,
+        "away": 1.715
+      },
+      "match_probs": {
+        "home": 0.2343,
+        "draw": 0.2468,
+        "away": 0.519
+      },
+      "over_25": 0.5289,
+      "btts": 0.545,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1172
+        },
+        {
+          "score": "0-1",
+          "prob": 0.101
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0971
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0901
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0652
+        }
+      ]
+    },
+    {
+      "league": "Eredivisie",
+      "div": "N1",
+      "date": "2026-11-29",
+      "time": "19:00",
+      "home_team": "Nijmegen",
+      "away_team": "Twente",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.489,
+        "away": 1.486
+      },
+      "match_probs": {
+        "home": 0.3746,
+        "draw": 0.2521,
+        "away": 0.3733
+      },
+      "over_25": 0.5711,
+      "btts": 0.6031,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1169
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0841
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0839
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0721
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0719
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-11-28",
+      "time": "18:00",
+      "home_team": "Vaduz",
+      "away_team": "Zurich",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.292,
+        "away": 1.302
+      },
+      "match_probs": {
+        "home": 0.3611,
+        "draw": 0.2731,
+        "away": 0.3659
+      },
+      "over_25": 0.4801,
+      "btts": 0.5325,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1301
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0929
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0921
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0818
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0812
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-11-28",
+      "time": "18:00",
+      "home_team": "Grasshoppers",
+      "away_team": "Basel",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.164,
+        "away": 1.634
+      },
+      "match_probs": {
+        "home": 0.2678,
+        "draw": 0.2532,
+        "away": 0.4789
+      },
+      "over_25": 0.5301,
+      "btts": 0.5576,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.12
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0955
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0947
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0813
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0675
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-11-28",
+      "time": "20:30",
+      "home_team": "Servette",
+      "away_team": "Lausanne",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.713,
+        "away": 1.333
+      },
+      "match_probs": {
+        "home": 0.4605,
+        "draw": 0.2439,
+        "away": 0.2955
+      },
+      "over_25": 0.587,
+      "btts": 0.6073,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1124
+        },
+        {
+          "score": "2-1",
+          "prob": 0.093
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0777
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0724
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0698
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-11-29",
+      "time": "14:00",
+      "home_team": "Luzern",
+      "away_team": "Lugano",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.745,
+        "away": 1.394
+      },
+      "match_probs": {
+        "home": 0.4551,
+        "draw": 0.2404,
+        "away": 0.3045
+      },
+      "over_25": 0.6074,
+      "btts": 0.6244,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1091
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0919
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0735
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0719
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0659
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-11-29",
+      "time": "16:30",
+      "home_team": "Sion",
+      "away_team": "Young Boys",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.158,
+        "away": 1.622
+      },
+      "match_probs": {
+        "home": 0.2681,
+        "draw": 0.2543,
+        "away": 0.4776
+      },
+      "over_25": 0.5257,
+      "btts": 0.5545,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1206
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0966
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0945
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0816
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0677
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-11-29",
+      "time": "16:30",
+      "home_team": "Thun",
+      "away_team": "St. Gallen",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.055,
+        "away": 1.263
+      },
+      "match_probs": {
+        "home": 0.5533,
+        "draw": 0.2186,
+        "away": 0.228
+      },
+      "over_25": 0.6441,
+      "btts": 0.6286,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.0973
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0966
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0765
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0712
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0662
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "home_team": "Vaduz",
+      "away_team": "Young Boys",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.074,
+        "away": 1.645
+      },
+      "match_probs": {
+        "home": 0.2439,
+        "draw": 0.2533,
+        "away": 0.5027
+      },
+      "over_25": 0.5113,
+      "btts": 0.5356,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1206
+        },
+        {
+          "score": "0-1",
+          "prob": 0.1043
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0958
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0892
+        },
+        {
+          "score": "0-0",
+          "prob": 0.07
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "home_team": "Thun",
+      "away_team": "Luzern",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.415,
+        "away": 1.266
+      },
+      "match_probs": {
+        "home": 0.6249,
+        "draw": 0.1909,
+        "away": 0.1843
+      },
+      "over_25": 0.7113,
+      "btts": 0.6565,
+      "top_scorelines": [
+        {
+          "score": "2-1",
+          "prob": 0.093
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0797
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0749
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0735
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0592
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-12-05",
+      "time": "20:30",
+      "home_team": "Zurich",
+      "away_team": "Lugano",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.577,
+        "away": 1.313
+      },
+      "match_probs": {
+        "home": 0.4319,
+        "draw": 0.2539,
+        "away": 0.3142
+      },
+      "over_25": 0.5519,
+      "btts": 0.5841,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1191
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0907
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0836
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0756
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0691
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-12-06",
+      "time": "14:00",
+      "home_team": "Basel",
+      "away_team": "Servette",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 2.081,
+        "away": 1.184
+      },
+      "match_probs": {
+        "home": 0.5767,
+        "draw": 0.2155,
+        "away": 0.2079
+      },
+      "over_25": 0.6335,
+      "btts": 0.6106,
+      "top_scorelines": [
+        {
+          "score": "2-1",
+          "prob": 0.0979
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0974
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0827
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0762
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0679
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "home_team": "Lausanne",
+      "away_team": "Sion",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.782,
+        "away": 1.052
+      },
+      "match_probs": {
+        "home": 0.5409,
+        "draw": 0.2405,
+        "away": 0.2186
+      },
+      "over_25": 0.5385,
+      "btts": 0.545,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.1141
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1009
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0982
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0933
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0627
+        }
+      ]
+    },
+    {
+      "league": "SwissSuperLeague",
+      "div": "SwissSuperLeague",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "home_team": "St. Gallen",
+      "away_team": "Grasshoppers",
+      "unseen_teams": [],
+      "expected_goals": {
+        "home": 1.744,
+        "away": 0.961
+      },
+      "match_probs": {
+        "home": 0.5539,
+        "draw": 0.2435,
+        "away": 0.2026
+      },
+      "over_25": 0.5076,
+      "btts": 0.5135,
+      "top_scorelines": [
+        {
+          "score": "1-1",
+          "prob": 0.116
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1127
+        },
+        {
+          "score": "2-0",
+          "prob": 0.1017
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0977
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0708
+        }
+      ]
+    }
+  ]
+}

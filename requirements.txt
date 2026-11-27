@@ -1,4 +1,12 @@
+# Core model
 numpy>=2.0
 pandas>=2.0
 scipy>=1.10
+
+# HTTP — curl_cffi gives Chrome TLS fingerprint so Sofascore/FotMob
+# endpoints that reject vanilla urllib don't 403 us
+curl_cffi>=0.7.0
+
+# Original dependency from initial scaffold (kept for backwards compat
+# with fetch_data.py; used for its browser-like User-Agent header)
 requests>=2.30

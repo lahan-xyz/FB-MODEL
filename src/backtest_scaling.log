@@ -1,0 +1,42 @@
+nohup: ignoring input
+[load_data] using /storage/emulated/0/Projects/FB-MODEL/src/data/processed/features.csv
+[run] Eliteserien 2023
+  b_home=0.453 b_away=0.351 LL=-3.149 (base -3.144)
+[run] Eliteserien 2024
+  b_home=0.455 b_away=0.390 LL=-3.034 (base -2.995)
+[run] Eliteserien 2025
+  b_home=0.473 b_away=0.411 LL=-3.129 (base -3.113)
+[run] Eredivisie 2023
+  b_home=0.690 b_away=0.747 LL=-3.113 (base -3.127)
+[run] Eredivisie 2024
+  b_home=0.670 b_away=0.670 LL=-3.038 (base -3.009)
+[run] Eredivisie 2025
+  b_home=0.690 b_away=0.731 LL=-2.990 (base -3.030)
+[run] SwissSuperLeague 2023
+  b_home=0.552 b_away=0.428 LL=-3.000 (base -3.028)
+[run] SwissSuperLeague 2024
+  b_home=0.389 b_away=0.322 LL=-2.951 (base -2.978)
+[run] SwissSuperLeague 2025
+  b_home=0.462 b_away=0.403 LL=-3.075 (base -3.088)
+
+=== Scaling vs base ===
+          league  year  n_test  base_poisson_ll  cal_poisson_ll  base_rmse_h  base_rmse_a  cal_rmse_h  cal_rmse_a  b_home  b_away  a_home  a_away
+     Eliteserien  2023     242           -3.144          -3.149        1.440        1.110       1.439       1.127   0.453   0.351   0.313   0.152
+     Eliteserien  2024     242           -2.995          -3.034        1.233        1.183       1.275       1.185   0.455   0.390   0.316   0.152
+     Eliteserien  2025     206           -3.113          -3.129        1.330        1.200       1.334       1.218   0.473   0.411   0.307   0.141
+      Eredivisie  2023     324           -3.127          -3.113        1.341        1.267       1.312       1.255   0.690   0.747   0.177   0.112
+      Eredivisie  2024     314           -3.009          -3.038        1.319        1.186       1.331       1.217   0.670   0.670   0.184   0.126
+      Eredivisie  2025     154           -3.030          -2.990        1.297        1.134       1.259       1.116   0.690   0.731   0.170   0.114
+SwissSuperLeague  2023     210           -3.028          -3.000        1.319        1.064       1.343       1.020   0.552   0.428   0.207   0.142
+SwissSuperLeague  2024     229           -2.978          -2.951        1.202        1.152       1.172       1.132   0.389   0.322   0.305   0.199
+SwissSuperLeague  2025     180           -3.088          -3.075        1.365        1.090       1.366       1.072   0.462   0.403   0.278   0.180
+
+=== Aggregates ===
+base_poisson_ll   -3.0569
+cal_poisson_ll    -3.0532
+base_rmse_h        1.3162
+cal_rmse_h         1.3146
+base_rmse_a        1.1539
+cal_rmse_a         1.1490
+
+mean b_home=0.537  mean b_away=0.495

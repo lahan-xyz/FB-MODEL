@@ -1,9 +1,30 @@
+# Downloaded and derived data -- reproducible from source URLs
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.json
+data/processed/*.txt
+data/processed/*.pkl
+data/processed/*.meta
+
+# Keep the directory tree even when empty
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
 .venv/
-src/data/raw/*.csv
-src/data/processed/*.csv
-src/data/processed/*.parquet
-src/data/*.log
-*.log
+venv/
+
+# Editor / OS
 .DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Backups of model source
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/

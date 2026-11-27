@@ -1,0 +1,1531 @@
+date,home_team,away_team,over25_odds,under25_odds,league
+2020-09-12,Heerenveen,Willem II,1.68,2.29,Eredivisie
+2020-09-12,Zwolle,Feyenoord,1.56,2.55,Eredivisie
+2020-09-12,Twente,For Sittard,1.71,2.22,Eredivisie
+2020-09-13,FC Emmen,VVV Venlo,1.8,2.09,Eredivisie
+2020-09-13,Heracles,Den Haag,1.66,2.31,Eredivisie
+2020-09-13,Sparta Rotterdam,Ajax,1.29,3.81,Eredivisie
+2020-09-13,Groningen,PSV Eindhoven,1.96,1.93,Eredivisie
+2020-09-13,Waalwijk,Vitesse,1.53,2.64,Eredivisie
+2020-09-18,VVV Venlo,Utrecht,1.66,2.32,Eredivisie
+2020-09-19,AZ Alkmaar,Zwolle,1.49,2.74,Eredivisie
+2020-09-19,Vitesse,Sparta Rotterdam,1.64,2.36,Eredivisie
+2020-09-19,PSV Eindhoven,FC Emmen,1.38,3.21,Eredivisie
+2020-09-19,For Sittard,Heerenveen,1.64,2.35,Eredivisie
+2020-09-20,Den Haag,Groningen,2.22,1.71,Eredivisie
+2020-09-20,Feyenoord,Twente,1.5,2.69,Eredivisie
+2020-09-20,Willem II,Heracles,1.87,2.02,Eredivisie
+2020-09-20,Ajax,Waalwijk,1.12,6.49,Eredivisie
+2020-09-25,Twente,Groningen,2.19,1.73,Eredivisie
+2020-09-26,Zwolle,Sparta Rotterdam,1.75,2.16,Eredivisie
+2020-09-26,For Sittard,AZ Alkmaar,1.6,2.46,Eredivisie
+2020-09-26,Heerenveen,VVV Venlo,1.52,2.64,Eredivisie
+2020-09-26,Ajax,Vitesse,1.33,3.52,Eredivisie
+2020-09-27,Feyenoord,Den Haag,1.29,3.72,Eredivisie
+2020-09-27,Utrecht,Waalwijk,1.36,3.29,Eredivisie
+2020-09-27,FC Emmen,Willem II,1.67,2.31,Eredivisie
+2020-09-27,Heracles,PSV Eindhoven,1.6,2.46,Eredivisie
+2020-10-02,Utrecht,Heerenveen,1.44,2.88,Eredivisie
+2020-10-03,Vitesse,Heracles,1.68,2.27,Eredivisie
+2020-10-03,VVV Venlo,Den Haag,1.74,2.17,Eredivisie
+2020-10-03,Twente,FC Emmen,1.64,2.37,Eredivisie
+2020-10-04,Groningen,Ajax,1.56,2.54,Eredivisie
+2020-10-04,Sparta Rotterdam,AZ Alkmaar,1.6,2.46,Eredivisie
+2020-10-04,Willem II,Feyenoord,1.61,2.43,Eredivisie
+2020-10-04,PSV Eindhoven,For Sittard,1.34,3.27,Eredivisie
+2020-10-17,Heracles,Waalwijk,1.62,2.4,Eredivisie
+2020-10-17,AZ Alkmaar,VVV Venlo,1.43,2.95,Eredivisie
+2020-10-17,Willem II,Twente,1.79,2.1,Eredivisie
+2020-10-18,Feyenoord,Sparta Rotterdam,1.46,2.81,Eredivisie
+2020-10-18,Ajax,Heerenveen,1.24,4.21,Eredivisie
+2020-10-18,Den Haag,Vitesse,1.63,2.39,Eredivisie
+2020-10-18,Groningen,Utrecht,2.01,1.88,Eredivisie
+2020-10-18,Zwolle,PSV Eindhoven,1.58,2.49,Eredivisie
+2020-10-18,FC Emmen,For Sittard,1.54,2.61,Eredivisie
+2020-10-21,Waalwijk,Zwolle,1.82,2.07,Eredivisie
+2020-10-24,VVV Venlo,Ajax,1.36,3.23,Eredivisie
+2020-10-24,Utrecht,Twente,1.52,2.67,Eredivisie
+2020-10-24,Zwolle,Willem II,1.75,2.17,Eredivisie
+2020-10-24,Heerenveen,FC Emmen,1.55,2.58,Eredivisie
+2020-10-25,For Sittard,Groningen,1.9,1.98,Eredivisie
+2020-10-25,Sparta Rotterdam,Heracles,1.92,1.96,Eredivisie
+2020-10-25,Vitesse,PSV Eindhoven,1.76,2.15,Eredivisie
+2020-10-25,Waalwijk,Feyenoord,1.45,2.85,Eredivisie
+2020-10-25,Den Haag,AZ Alkmaar,1.58,2.48,Eredivisie
+2020-10-31,Twente,Zwolle,1.75,2.17,Eredivisie
+2020-10-31,Ajax,For Sittard,1.14,5.76,Eredivisie
+2020-10-31,Groningen,VVV Venlo,1.82,2.07,Eredivisie
+2020-10-31,Willem II,Vitesse,1.74,2.18,Eredivisie
+2020-11-01,Heracles,Utrecht,1.59,2.47,Eredivisie
+2020-11-01,FC Emmen,Feyenoord,1.52,2.65,Eredivisie
+2020-11-01,Sparta Rotterdam,Heerenveen,1.66,2.32,Eredivisie
+2020-11-01,PSV Eindhoven,Den Haag,1.36,3.23,Eredivisie
+2020-11-01,AZ Alkmaar,Waalwijk,1.34,3.35,Eredivisie
+2020-11-06,For Sittard,Zwolle,1.66,2.33,Eredivisie
+2020-11-07,Den Haag,Twente,1.64,2.35,Eredivisie
+2020-11-07,VVV Venlo,Heracles,1.72,2.2,Eredivisie
+2020-11-07,Waalwijk,Sparta Rotterdam,1.8,2.09,Eredivisie
+2020-11-08,Utrecht,Ajax,1.33,3.52,Eredivisie
+2020-11-08,Feyenoord,Groningen,1.83,2.05,Eredivisie
+2020-11-08,Vitesse,FC Emmen,1.53,2.63,Eredivisie
+2020-11-08,Heerenveen,AZ Alkmaar,1.44,2.9,Eredivisie
+2020-11-08,PSV Eindhoven,Willem II,1.48,2.77,Eredivisie
+2020-11-21,Willem II,VVV Venlo,1.6,2.44,Eredivisie
+2020-11-21,Groningen,Vitesse,2.07,1.83,Eredivisie
+2020-11-21,Zwolle,Utrecht,1.62,2.39,Eredivisie
+2020-11-22,Ajax,Heracles,1.25,4.19,Eredivisie
+2020-11-22,For Sittard,Feyenoord,1.39,3.12,Eredivisie
+2020-11-22,Sparta Rotterdam,Den Haag,1.64,2.36,Eredivisie
+2020-11-22,Twente,PSV Eindhoven,1.62,2.41,Eredivisie
+2020-11-22,Waalwijk,Heerenveen,1.54,2.59,Eredivisie
+2020-11-22,AZ Alkmaar,FC Emmen,1.33,3.45,Eredivisie
+2020-11-27,Twente,Waalwijk,1.43,2.97,Eredivisie
+2020-11-28,FC Emmen,Ajax,1.24,4.28,Eredivisie
+2020-11-28,Den Haag,Heerenveen,1.5,2.68,Eredivisie
+2020-11-28,VVV Venlo,Zwolle,1.74,2.19,Eredivisie
+2020-11-29,Vitesse,For Sittard,1.42,2.99,Eredivisie
+2020-11-29,Feyenoord,Utrecht,1.48,2.75,Eredivisie
+2020-11-29,Groningen,Willem II,1.99,1.9,Eredivisie
+2020-11-29,Heracles,AZ Alkmaar,1.53,2.64,Eredivisie
+2020-11-29,PSV Eindhoven,Sparta Rotterdam,1.6,2.38,Eredivisie
+2020-12-04,Sparta Rotterdam,FC Emmen,1.62,2.4,Eredivisie
+2020-12-05,Waalwijk,VVV Venlo,1.58,2.5,Eredivisie
+2020-12-05,For Sittard,Willem II,1.58,2.5,Eredivisie
+2020-12-05,Ajax,Twente,1.25,4.13,Eredivisie
+2020-12-05,Zwolle,Vitesse,1.88,2.0,Eredivisie
+2020-12-06,Feyenoord,Heracles,1.68,2.28,Eredivisie
+2020-12-06,AZ Alkmaar,Groningen,1.81,2.08,Eredivisie
+2020-12-06,Utrecht,Den Haag,1.3,3.5,Eredivisie
+2020-12-06,Heerenveen,PSV Eindhoven,1.51,2.68,Eredivisie
+2020-12-11,Heracles,For Sittard,1.69,2.26,Eredivisie
+2020-12-12,Groningen,Waalwijk,1.78,2.12,Eredivisie
+2020-12-12,FC Emmen,Den Haag,1.59,2.46,Eredivisie
+2020-12-12,Ajax,Zwolle,1.24,4.04,Eredivisie
+2020-12-13,Vitesse,Heerenveen,1.54,2.6,Eredivisie
+2020-12-13,VVV Venlo,Feyenoord,1.46,2.84,Eredivisie
+2020-12-13,Willem II,Sparta Rotterdam,1.88,2.02,Eredivisie
+2020-12-13,PSV Eindhoven,Utrecht,1.54,2.61,Eredivisie
+2020-12-13,Twente,AZ Alkmaar,1.52,2.64,Eredivisie
+2020-12-18,Zwolle,FC Emmen,1.75,2.17,Eredivisie
+2020-12-19,Sparta Rotterdam,Groningen,2.17,1.75,Eredivisie
+2020-12-19,VVV Venlo,Twente,1.5,2.69,Eredivisie
+2020-12-19,Waalwijk,PSV Eindhoven,1.42,2.95,Eredivisie
+2020-12-19,Utrecht,For Sittard,1.31,3.56,Eredivisie
+2020-12-20,Vitesse,Feyenoord,1.79,2.1,Eredivisie
+2020-12-20,Den Haag,Ajax,1.16,5.57,Eredivisie
+2020-12-20,Heerenveen,Heracles,1.76,2.15,Eredivisie
+2020-12-20,AZ Alkmaar,Willem II,1.35,3.3,Eredivisie
+2020-12-22,For Sittard,Waalwijk,1.54,2.59,Eredivisie
+2020-12-22,FC Emmen,Utrecht,1.58,2.49,Eredivisie
+2020-12-22,PSV Eindhoven,VVV Venlo,1.4,3.06,Eredivisie
+2020-12-22,Twente,Sparta Rotterdam,1.71,2.22,Eredivisie
+2020-12-23,AZ Alkmaar,Vitesse,1.55,2.56,Eredivisie
+2020-12-23,Willem II,Ajax,1.21,4.68,Eredivisie
+2020-12-23,Den Haag,Zwolle,1.79,2.1,Eredivisie
+2020-12-23,Groningen,Heracles,2.19,1.73,Eredivisie
+2020-12-23,Feyenoord,Heerenveen,1.54,2.59,Eredivisie
+2020-12-27,Utrecht,AZ Alkmaar,1.41,3.01,Eredivisie
+2021-01-09,Waalwijk,Den Haag,1.7,2.24,Eredivisie
+2021-01-09,FC Emmen,Twente,1.7,2.24,Eredivisie
+2021-01-09,Heracles,Vitesse,1.88,2.01,Eredivisie
+2021-01-09,Zwolle,AZ Alkmaar,1.62,2.4,Eredivisie
+2021-01-09,Utrecht,Groningen,1.85,2.04,Eredivisie
+2021-01-10,Sparta Rotterdam,Feyenoord,1.67,2.3,Eredivisie
+2021-01-10,Heerenveen,For Sittard,1.51,2.65,Eredivisie
+2021-01-10,VVV Venlo,Willem II,1.65,2.35,Eredivisie
+2021-01-10,Ajax,PSV Eindhoven,1.43,2.93,Eredivisie
+2021-01-12,Vitesse,Utrecht,1.68,2.28,Eredivisie
+2021-01-12,Heracles,FC Emmen,1.94,1.94,Eredivisie
+2021-01-13,PSV Eindhoven,AZ Alkmaar,1.57,2.51,Eredivisie
+2021-01-13,Den Haag,VVV Venlo,1.83,2.06,Eredivisie
+2021-01-13,For Sittard,Sparta Rotterdam,1.72,2.21,Eredivisie
+2021-01-13,Feyenoord,Zwolle,1.63,2.37,Eredivisie
+2021-01-14,Heerenveen,Waalwijk,1.58,2.48,Eredivisie
+2021-01-14,Twente,Ajax,1.29,3.77,Eredivisie
+2021-01-14,Willem II,Groningen,1.89,1.99,Eredivisie
+2021-01-16,FC Emmen,Vitesse,1.61,2.43,Eredivisie
+2021-01-16,Sparta Rotterdam,PSV Eindhoven,1.75,2.17,Eredivisie
+2021-01-16,Utrecht,Heracles,1.87,2.03,Eredivisie
+2021-01-16,Zwolle,For Sittard,1.81,2.08,Eredivisie
+2021-01-16,AZ Alkmaar,Den Haag,1.27,3.94,Eredivisie
+2021-01-17,Waalwijk,Willem II,1.6,2.45,Eredivisie
+2021-01-17,Groningen,Twente,1.89,1.99,Eredivisie
+2021-01-17,VVV Venlo,Heerenveen,1.58,2.49,Eredivisie
+2021-01-17,Ajax,Feyenoord,1.33,3.48,Eredivisie
+2021-01-22,Willem II,Zwolle,1.81,2.07,Eredivisie
+2021-01-23,Den Haag,FC Emmen,1.84,2.06,Eredivisie
+2021-01-23,Vitesse,Groningen,1.81,2.08,Eredivisie
+2021-01-23,PSV Eindhoven,Waalwijk,1.44,2.88,Eredivisie
+2021-01-23,Heracles,Heerenveen,1.85,2.04,Eredivisie
+2021-01-24,For Sittard,Ajax,1.24,4.22,Eredivisie
+2021-01-24,Twente,VVV Venlo,1.53,2.62,Eredivisie
+2021-01-24,Utrecht,Sparta Rotterdam,1.72,2.2,Eredivisie
+2021-01-24,Feyenoord,AZ Alkmaar,1.62,2.4,Eredivisie
+2021-01-26,Zwolle,Heracles,2.18,1.74,Eredivisie
+2021-01-26,FC Emmen,PSV Eindhoven,1.54,2.61,Eredivisie
+2021-01-26,Groningen,Den Haag,1.8,2.09,Eredivisie
+2021-01-27,AZ Alkmaar,Utrecht,1.6,2.45,Eredivisie
+2021-01-27,VVV Venlo,Vitesse,1.57,2.5,Eredivisie
+2021-01-27,Waalwijk,For Sittard,1.65,2.33,Eredivisie
+2021-01-27,Heerenveen,Feyenoord,1.51,2.67,Eredivisie
+2021-01-28,Ajax,Willem II,1.17,5.23,Eredivisie
+2021-01-28,Sparta Rotterdam,Twente,1.66,2.32,Eredivisie
+2021-01-30,Heracles,Groningen,2.15,1.76,Eredivisie
+2021-01-30,Utrecht,Zwolle,1.75,2.16,Eredivisie
+2021-01-30,For Sittard,VVV Venlo,1.64,2.35,Eredivisie
+2021-01-30,Vitesse,Waalwijk,1.49,2.74,Eredivisie
+2021-01-31,Twente,Heerenveen,1.7,2.24,Eredivisie
+2021-01-31,Feyenoord,PSV Eindhoven,1.63,2.38,Eredivisie
+2021-01-31,Willem II,FC Emmen,1.71,2.23,Eredivisie
+2021-01-31,AZ Alkmaar,Ajax,1.4,3.09,Eredivisie
+2021-01-31,Den Haag,Sparta Rotterdam,1.89,1.99,Eredivisie
+2021-02-05,For Sittard,Heracles,1.83,2.06,Eredivisie
+2021-02-06,FC Emmen,AZ Alkmaar,1.43,2.94,Eredivisie
+2021-02-06,Zwolle,Waalwijk,1.81,2.07,Eredivisie
+2021-02-06,Heerenveen,Vitesse,1.79,2.11,Eredivisie
+2021-02-06,PSV Eindhoven,Twente,1.55,2.57,Eredivisie
+2021-02-12,Waalwijk,FC Emmen,1.81,2.08,Eredivisie
+2021-02-13,Groningen,Zwolle,2.05,1.85,Eredivisie
+2021-02-13,Sparta Rotterdam,For Sittard,1.81,2.09,Eredivisie
+2021-02-13,Den Haag,PSV Eindhoven,1.55,2.54,Eredivisie
+2021-02-13,Heracles,Ajax,1.43,2.93,Eredivisie
+2021-02-14,AZ Alkmaar,Heerenveen,1.48,2.76,Eredivisie
+2021-02-14,Feyenoord,Willem II,1.45,2.85,Eredivisie
+2021-02-14,Utrecht,VVV Venlo,1.51,2.69,Eredivisie
+2021-02-14,Vitesse,Twente,1.82,2.06,Eredivisie
+2021-02-19,Willem II,Utrecht,1.63,2.38,Eredivisie
+2021-02-20,FC Emmen,Zwolle,1.78,2.12,Eredivisie
+2021-02-20,VVV Venlo,AZ Alkmaar,1.42,3.01,Eredivisie
+2021-02-20,For Sittard,Den Haag,1.59,2.46,Eredivisie
+2021-02-21,Twente,Feyenoord,1.59,2.46,Eredivisie
+2021-02-21,Heerenveen,Groningen,1.97,1.91,Eredivisie
+2021-02-21,Waalwijk,Heracles,1.88,2.01,Eredivisie
+2021-02-21,PSV Eindhoven,Vitesse,1.85,2.04,Eredivisie
+2021-02-21,Ajax,Sparta Rotterdam,1.36,3.27,Eredivisie
+2021-02-24,Willem II,Den Haag,1.72,2.21,Eredivisie
+2021-02-24,Groningen,Feyenoord,1.72,2.2,Eredivisie
+2021-02-26,Zwolle,Heerenveen,1.74,2.19,Eredivisie
+2021-02-27,Utrecht,FC Emmen,1.42,2.94,Eredivisie
+2021-02-27,Den Haag,Waalwijk,1.79,2.11,Eredivisie
+2021-02-27,Vitesse,VVV Venlo,1.57,2.5,Eredivisie
+2021-02-27,Heracles,Twente,1.96,1.93,Eredivisie
+2021-02-28,Sparta Rotterdam,Willem II,1.85,2.04,Eredivisie
+2021-02-28,Groningen,For Sittard,1.86,2.03,Eredivisie
+2021-02-28,PSV Eindhoven,Ajax,1.45,2.88,Eredivisie
+2021-02-28,AZ Alkmaar,Feyenoord,1.45,2.88,Eredivisie
+2021-03-05,FC Emmen,Sparta Rotterdam,1.93,1.96,Eredivisie
+2021-03-06,Feyenoord,VVV Venlo,1.37,3.26,Eredivisie
+2021-03-06,Twente,Willem II,1.67,2.3,Eredivisie
+2021-03-06,Heerenveen,Den Haag,1.74,2.18,Eredivisie
+2021-03-06,Waalwijk,Utrecht,1.64,2.35,Eredivisie
+2021-03-07,Ajax,Groningen,1.34,3.34,Eredivisie
+2021-03-07,For Sittard,PSV Eindhoven,1.45,2.88,Eredivisie
+2021-03-07,Heracles,Zwolle,1.89,2.0,Eredivisie
+2021-03-07,Vitesse,AZ Alkmaar,1.81,2.08,Eredivisie
+2021-03-09,VVV Venlo,Sparta Rotterdam,2.06,1.84,Eredivisie
+2021-03-13,Willem II,Heerenveen,1.73,2.2,Eredivisie
+2021-03-13,Den Haag,Heracles,1.9,1.98,Eredivisie
+2021-03-13,AZ Alkmaar,Twente,1.52,2.67,Eredivisie
+2021-03-13,Groningen,FC Emmen,2.15,1.76,Eredivisie
+2021-03-13,Sparta Rotterdam,Waalwijk,2.03,1.87,Eredivisie
+2021-03-14,VVV Venlo,For Sittard,1.74,2.17,Eredivisie
+2021-03-14,PSV Eindhoven,Feyenoord,1.5,2.7,Eredivisie
+2021-03-14,Utrecht,Vitesse,1.87,2.02,Eredivisie
+2021-03-14,Zwolle,Ajax,1.28,3.86,Eredivisie
+2021-03-19,Heerenveen,Twente,1.83,2.06,Eredivisie
+2021-03-20,For Sittard,Utrecht,1.6,2.46,Eredivisie
+2021-03-20,Feyenoord,FC Emmen,1.47,2.79,Eredivisie
+2021-03-20,Waalwijk,Groningen,2.04,1.85,Eredivisie
+2021-03-21,Zwolle,VVV Venlo,1.84,2.06,Eredivisie
+2021-03-21,AZ Alkmaar,PSV Eindhoven,1.49,2.73,Eredivisie
+2021-03-21,Vitesse,Willem II,1.76,2.14,Eredivisie
+2021-03-21,Heracles,Sparta Rotterdam,2.19,1.74,Eredivisie
+2021-03-21,Ajax,Den Haag,1.17,5.19,Eredivisie
+2021-04-03,VVV Venlo,Groningen,2.01,1.88,Eredivisie
+2021-04-03,Twente,Vitesse,1.86,2.03,Eredivisie
+2021-04-03,Willem II,AZ Alkmaar,1.56,2.53,Eredivisie
+2021-04-03,Sparta Rotterdam,Zwolle,1.96,1.93,Eredivisie
+2021-04-04,Feyenoord,For Sittard,1.44,2.89,Eredivisie
+2021-04-04,Den Haag,Utrecht,1.44,2.88,Eredivisie
+2021-04-04,PSV Eindhoven,Heracles,1.66,2.31,Eredivisie
+2021-04-04,FC Emmen,Waalwijk,1.76,2.15,Eredivisie
+2021-04-04,Heerenveen,Ajax,1.26,4.06,Eredivisie
+2021-04-09,Vitesse,Den Haag,1.5,2.65,Eredivisie
+2021-04-10,Heracles,Willem II,1.94,1.94,Eredivisie
+2021-04-10,AZ Alkmaar,Sparta Rotterdam,1.57,2.52,Eredivisie
+2021-04-10,For Sittard,FC Emmen,1.81,2.07,Eredivisie
+2021-04-10,Zwolle,Twente,1.87,2.02,Eredivisie
+2021-04-11,Utrecht,Feyenoord,1.59,2.47,Eredivisie
+2021-04-11,Groningen,Heerenveen,1.95,1.93,Eredivisie
+2021-04-11,VVV Venlo,PSV Eindhoven,1.38,3.12,Eredivisie
+2021-04-11,Waalwijk,Ajax,1.28,3.84,Eredivisie
+2021-04-22,Ajax,Utrecht,1.4,3.09,Eredivisie
+2021-04-23,Willem II,Waalwijk,1.81,2.08,Eredivisie
+2021-04-24,Heerenveen,Zwolle,1.7,2.25,Eredivisie
+2021-04-24,PSV Eindhoven,Groningen,1.48,2.72,Eredivisie
+2021-04-24,Sparta Rotterdam,VVV Venlo,1.75,2.17,Eredivisie
+2021-04-25,FC Emmen,Heracles,2.01,1.88,Eredivisie
+2021-04-25,Ajax,AZ Alkmaar,1.41,3.04,Eredivisie
+2021-04-25,Den Haag,For Sittard,1.71,2.23,Eredivisie
+2021-04-25,Feyenoord,Vitesse,1.58,2.5,Eredivisie
+2021-04-25,Twente,Utrecht,1.75,2.16,Eredivisie
+2021-05-01,Heracles,VVV Venlo,1.7,2.24,Eredivisie
+2021-05-01,For Sittard,Twente,1.77,2.13,Eredivisie
+2021-05-01,Vitesse,Zwolle,1.67,2.3,Eredivisie
+2021-05-01,Waalwijk,AZ Alkmaar,1.39,3.14,Eredivisie
+2021-05-01,Utrecht,Willem II,1.62,2.39,Eredivisie
+2021-05-02,Den Haag,Feyenoord,1.41,3.02,Eredivisie
+2021-05-02,Ajax,FC Emmen,1.28,3.79,Eredivisie
+2021-05-02,Groningen,Sparta Rotterdam,2.13,1.77,Eredivisie
+2021-05-02,PSV Eindhoven,Heerenveen,1.37,3.16,Eredivisie
+2021-05-07,Sparta Rotterdam,Vitesse,1.9,1.99,Eredivisie
+2021-05-08,Twente,Heracles,2.02,1.87,Eredivisie
+2021-05-08,Heerenveen,Utrecht,1.62,2.39,Eredivisie
+2021-05-08,AZ Alkmaar,For Sittard,1.42,2.97,Eredivisie
+2021-05-08,VVV Venlo,Waalwijk,1.89,1.99,Eredivisie
+2021-05-09,FC Emmen,Groningen,2.08,1.81,Eredivisie
+2021-05-09,Feyenoord,Ajax,1.34,3.41,Eredivisie
+2021-05-09,Zwolle,Den Haag,1.72,2.2,Eredivisie
+2021-05-09,Willem II,PSV Eindhoven,1.49,2.72,Eredivisie
+2021-05-13,Ajax,VVV Venlo,1.24,4.17,Eredivisie
+2021-05-13,Den Haag,Willem II,1.76,2.15,Eredivisie
+2021-05-13,FC Emmen,Heerenveen,1.61,2.41,Eredivisie
+2021-05-13,For Sittard,Vitesse,1.66,2.31,Eredivisie
+2021-05-13,Groningen,AZ Alkmaar,1.67,2.31,Eredivisie
+2021-05-13,Heracles,Feyenoord,1.5,2.68,Eredivisie
+2021-05-13,PSV Eindhoven,Zwolle,1.32,3.48,Eredivisie
+2021-05-13,Sparta Rotterdam,Utrecht,1.7,2.25,Eredivisie
+2021-05-13,Waalwijk,Twente,1.68,2.29,Eredivisie
+2021-05-16,AZ Alkmaar,Heracles,1.43,2.89,Eredivisie
+2021-05-16,Feyenoord,Waalwijk,1.31,3.5,Eredivisie
+2021-05-16,Heerenveen,Sparta Rotterdam,1.66,2.29,Eredivisie
+2021-05-16,Twente,Den Haag,1.41,3.0,Eredivisie
+2021-05-16,Utrecht,PSV Eindhoven,1.49,2.68,Eredivisie
+2021-05-16,Vitesse,Ajax,1.26,4.03,Eredivisie
+2021-05-16,VVV Venlo,FC Emmen,1.47,2.76,Eredivisie
+2021-05-16,Willem II,For Sittard,1.44,2.86,Eredivisie
+2021-05-16,Zwolle,Groningen,1.62,2.38,Eredivisie
+2021-08-13,Go Ahead Eagles,Heerenveen,1.94,1.94,Eredivisie
+2021-08-14,Waalwijk,AZ Alkmaar,1.63,2.37,Eredivisie
+2021-08-14,Heracles,PSV Eindhoven,1.78,2.11,Eredivisie
+2021-08-14,For Sittard,Twente,1.86,2.03,Eredivisie
+2021-08-14,Ajax,Nijmegen,1.19,4.89,Eredivisie
+2021-08-15,Cambuur,Groningen,1.83,2.05,Eredivisie
+2021-08-15,Utrecht,Sparta Rotterdam,1.94,1.94,Eredivisie
+2021-08-15,Zwolle,Vitesse,1.77,2.13,Eredivisie
+2021-08-15,Willem II,Feyenoord,1.75,2.17,Eredivisie
+2021-08-20,Nijmegen,Zwolle,1.93,1.96,Eredivisie
+2021-08-21,Heerenveen,Waalwijk,1.65,2.34,Eredivisie
+2021-08-21,PSV Eindhoven,Cambuur,1.38,3.11,Eredivisie
+2021-08-21,Sparta Rotterdam,Heracles,1.94,1.94,Eredivisie
+2021-08-21,Groningen,Utrecht,1.86,2.03,Eredivisie
+2021-08-22,Twente,Ajax,1.36,3.23,Eredivisie
+2021-08-22,Feyenoord,Go Ahead Eagles,1.41,2.99,Eredivisie
+2021-08-22,Vitesse,Willem II,1.65,2.34,Eredivisie
+2021-08-27,For Sittard,Waalwijk,1.66,2.31,Eredivisie
+2021-08-28,Cambuur,Twente,1.74,2.18,Eredivisie
+2021-08-28,Go Ahead Eagles,Sparta Rotterdam,2.15,1.76,Eredivisie
+2021-08-28,PSV Eindhoven,Groningen,1.54,2.56,Eredivisie
+2021-08-28,Willem II,Zwolle,1.98,1.9,Eredivisie
+2021-08-29,Utrecht,Feyenoord,1.64,2.37,Eredivisie
+2021-08-29,Ajax,Vitesse,1.22,4.52,Eredivisie
+2021-08-29,Heracles,Nijmegen,1.74,2.19,Eredivisie
+2021-08-29,Heerenveen,AZ Alkmaar,1.68,2.29,Eredivisie
+2021-09-11,Twente,Utrecht,1.76,2.14,Eredivisie
+2021-09-11,Cambuur,Go Ahead Eagles,1.64,2.36,Eredivisie
+2021-09-11,Zwolle,Ajax,1.39,3.07,Eredivisie
+2021-09-11,AZ Alkmaar,PSV Eindhoven,1.61,2.42,Eredivisie
+2021-09-12,Nijmegen,Willem II,1.88,2.02,Eredivisie
+2021-09-12,Groningen,Heerenveen,1.85,2.04,Eredivisie
+2021-09-12,Sparta Rotterdam,For Sittard,1.85,2.05,Eredivisie
+2021-09-12,Waalwijk,Vitesse,1.7,2.23,Eredivisie
+2021-09-17,Sparta Rotterdam,Nijmegen,1.92,1.97,Eredivisie
+2021-09-18,Heerenveen,For Sittard,1.69,2.23,Eredivisie
+2021-09-18,Willem II,Groningen,1.93,1.95,Eredivisie
+2021-09-18,Ajax,Cambuur,1.14,5.85,Eredivisie
+2021-09-18,Utrecht,Waalwijk,1.48,2.72,Eredivisie
+2021-09-19,Go Ahead Eagles,Zwolle,2.2,1.72,Eredivisie
+2021-09-19,PSV Eindhoven,Feyenoord,1.65,2.34,Eredivisie
+2021-09-19,Heracles,AZ Alkmaar,1.72,2.21,Eredivisie
+2021-09-19,Vitesse,Twente,1.79,2.1,Eredivisie
+2021-09-21,For Sittard,Ajax,1.28,3.86,Eredivisie
+2021-09-21,Waalwijk,Willem II,1.77,2.14,Eredivisie
+2021-09-22,Go Ahead Eagles,PSV Eindhoven,1.57,2.51,Eredivisie
+2021-09-22,Nijmegen,Utrecht,1.85,2.05,Eredivisie
+2021-09-22,Groningen,Vitesse,1.88,2.01,Eredivisie
+2021-09-22,Feyenoord,Heerenveen,1.46,2.81,Eredivisie
+2021-09-22,Zwolle,Sparta Rotterdam,2.31,1.66,Eredivisie
+2021-09-23,Cambuur,Heracles,1.62,2.41,Eredivisie
+2021-09-23,Twente,AZ Alkmaar,1.88,2.0,Eredivisie
+2021-09-25,Willem II,PSV Eindhoven,1.58,2.5,Eredivisie
+2021-09-25,Ajax,Groningen,1.18,5.0,Eredivisie
+2021-09-25,Vitesse,For Sittard,1.68,2.29,Eredivisie
+2021-09-25,Feyenoord,Nijmegen,1.47,2.77,Eredivisie
+2021-09-25,Utrecht,Zwolle,1.65,2.34,Eredivisie
+2021-09-26,Sparta Rotterdam,Cambuur,1.6,2.45,Eredivisie
+2021-09-26,AZ Alkmaar,Go Ahead Eagles,1.53,2.63,Eredivisie
+2021-09-26,Heerenveen,Twente,1.91,1.98,Eredivisie
+2021-09-26,Heracles,Waalwijk,1.61,2.43,Eredivisie
+2021-10-01,Groningen,Twente,2.02,1.87,Eredivisie
+2021-10-02,Waalwijk,Go Ahead Eagles,1.79,2.11,Eredivisie
+2021-10-02,Heracles,Willem II,1.78,2.13,Eredivisie
+2021-10-02,Zwolle,Heerenveen,1.85,2.04,Eredivisie
+2021-10-02,For Sittard,Nijmegen,1.9,1.99,Eredivisie
+2021-10-03,Ajax,Utrecht,1.28,3.82,Eredivisie
+2021-10-03,Cambuur,AZ Alkmaar,1.49,2.71,Eredivisie
+2021-10-03,Vitesse,Feyenoord,1.65,2.31,Eredivisie
+2021-10-03,PSV Eindhoven,Sparta Rotterdam,1.47,2.77,Eredivisie
+2021-10-16,Feyenoord,Waalwijk,1.36,3.27,Eredivisie
+2021-10-16,Go Ahead Eagles,Heracles,1.89,2.0,Eredivisie
+2021-10-16,Heerenveen,Ajax,1.29,3.68,Eredivisie
+2021-10-16,For Sittard,Cambuur,1.67,2.31,Eredivisie
+2021-10-16,PSV Eindhoven,Zwolle,1.43,2.89,Eredivisie
+2021-10-17,AZ Alkmaar,Utrecht,1.69,2.27,Eredivisie
+2021-10-17,Nijmegen,Vitesse,1.88,2.01,Eredivisie
+2021-10-17,Sparta Rotterdam,Groningen,2.05,1.85,Eredivisie
+2021-10-17,Twente,Willem II,1.89,2.0,Eredivisie
+2021-10-22,Willem II,For Sittard,1.85,2.04,Eredivisie
+2021-10-23,Utrecht,Heerenveen,1.47,2.8,Eredivisie
+2021-10-23,Zwolle,Heracles,2.09,1.8,Eredivisie
+2021-10-23,Waalwijk,Sparta Rotterdam,1.97,1.92,Eredivisie
+2021-10-24,Twente,Nijmegen,1.93,1.96,Eredivisie
+2021-10-24,Cambuur,Feyenoord,1.48,2.75,Eredivisie
+2021-10-24,Vitesse,Go Ahead Eagles,1.74,2.18,Eredivisie
+2021-10-24,Ajax,PSV Eindhoven,1.37,3.26,Eredivisie
+2021-10-24,Groningen,AZ Alkmaar,2.03,1.87,Eredivisie
+2021-10-30,PSV Eindhoven,Twente,1.63,2.39,Eredivisie
+2021-10-30,Heracles,Ajax,1.38,3.15,Eredivisie
+2021-10-30,Heerenveen,Vitesse,1.68,2.28,Eredivisie
+2021-10-30,AZ Alkmaar,Zwolle,1.56,2.53,Eredivisie
+2021-10-31,Sparta Rotterdam,Feyenoord,1.63,2.39,Eredivisie
+2021-10-31,Nijmegen,Groningen,2.21,1.72,Eredivisie
+2021-10-31,Utrecht,Willem II,1.58,2.48,Eredivisie
+2021-10-31,Waalwijk,Cambuur,1.7,2.25,Eredivisie
+2021-10-31,Go Ahead Eagles,For Sittard,1.7,2.24,Eredivisie
+2021-11-05,Twente,Heracles,2.06,1.84,Eredivisie
+2021-11-06,Nijmegen,Heerenveen,1.81,2.07,Eredivisie
+2021-11-06,Willem II,Sparta Rotterdam,2.1,1.79,Eredivisie
+2021-11-06,Zwolle,Cambuur,1.81,2.07,Eredivisie
+2021-11-07,Groningen,Waalwijk,2.0,1.89,Eredivisie
+2021-11-07,For Sittard,PSV Eindhoven,1.57,2.51,Eredivisie
+2021-11-07,Feyenoord,AZ Alkmaar,1.65,2.34,Eredivisie
+2021-11-07,Vitesse,Utrecht,1.78,2.1,Eredivisie
+2021-11-07,Ajax,Go Ahead Eagles,1.18,5.19,Eredivisie
+2021-11-20,PSV Eindhoven,Vitesse,1.63,2.38,Eredivisie
+2021-11-20,Sparta Rotterdam,Twente,2.56,1.55,Eredivisie
+2021-11-20,AZ Alkmaar,Nijmegen,1.61,2.43,Eredivisie
+2021-11-20,Heracles,For Sittard,1.89,2.0,Eredivisie
+2021-11-21,Go Ahead Eagles,Groningen,1.95,1.93,Eredivisie
+2021-11-21,Feyenoord,Zwolle,1.44,2.88,Eredivisie
+2021-11-21,Heerenveen,Willem II,1.7,2.24,Eredivisie
+2021-11-21,Waalwijk,Ajax,1.24,4.16,Eredivisie
+2021-11-21,Cambuur,Utrecht,1.59,2.48,Eredivisie
+2021-11-26,Nijmegen,Cambuur,1.93,1.95,Eredivisie
+2021-11-27,For Sittard,Groningen,2.03,1.87,Eredivisie
+2021-11-27,Zwolle,Waalwijk,2.01,1.88,Eredivisie
+2021-11-27,Willem II,Go Ahead Eagles,1.96,1.93,Eredivisie
+2021-11-28,Sparta Rotterdam,Ajax,1.5,2.66,Eredivisie
+2021-11-28,Twente,Feyenoord,1.83,2.06,Eredivisie
+2021-11-28,Utrecht,Heracles,1.78,2.12,Eredivisie
+2021-11-28,Heerenveen,PSV Eindhoven,1.49,2.72,Eredivisie
+2021-11-28,Vitesse,AZ Alkmaar,1.95,1.93,Eredivisie
+2021-12-01,Feyenoord,Heracles,1.56,2.56,Eredivisie
+2021-12-02,AZ Alkmaar,For Sittard,1.36,3.23,Eredivisie
+2021-12-02,Ajax,Willem II,1.2,4.71,Eredivisie
+2021-12-03,Groningen,Zwolle,2.33,1.66,Eredivisie
+2021-12-04,PSV Eindhoven,Utrecht,1.56,2.55,Eredivisie
+2021-12-04,Cambuur,Vitesse,1.59,2.47,Eredivisie
+2021-12-04,Heracles,Heerenveen,1.64,2.36,Eredivisie
+2021-12-05,Waalwijk,Nijmegen,1.91,1.98,Eredivisie
+2021-12-05,AZ Alkmaar,Sparta Rotterdam,1.88,2.01,Eredivisie
+2021-12-05,Go Ahead Eagles,Twente,2.13,1.77,Eredivisie
+2021-12-05,Feyenoord,For Sittard,1.35,3.27,Eredivisie
+2021-12-10,Willem II,Cambuur,1.69,2.26,Eredivisie
+2021-12-11,Utrecht,Go Ahead Eagles,1.72,2.21,Eredivisie
+2021-12-11,Heerenveen,Sparta Rotterdam,1.88,2.02,Eredivisie
+2021-12-11,Zwolle,For Sittard,2.13,1.78,Eredivisie
+2021-12-12,Twente,Waalwijk,2.05,1.85,Eredivisie
+2021-12-12,Groningen,Feyenoord,1.72,2.2,Eredivisie
+2021-12-12,Vitesse,Heracles,1.83,2.06,Eredivisie
+2021-12-12,Ajax,AZ Alkmaar,1.49,2.71,Eredivisie
+2021-12-12,Nijmegen,PSV Eindhoven,1.45,2.84,Eredivisie
+2021-12-18,For Sittard,Utrecht,1.7,2.24,Eredivisie
+2021-12-18,Sparta Rotterdam,Vitesse,2.25,1.7,Eredivisie
+2021-12-18,AZ Alkmaar,Willem II,1.58,2.46,Eredivisie
+2021-12-18,Heracles,Groningen,2.33,1.65,Eredivisie
+2021-12-18,Zwolle,Twente,2.35,1.65,Eredivisie
+2021-12-19,Cambuur,Heerenveen,1.53,2.62,Eredivisie
+2021-12-19,Feyenoord,Ajax,1.6,2.45,Eredivisie
+2021-12-19,Go Ahead Eagles,Nijmegen,2.1,1.79,Eredivisie
+2021-12-19,Waalwijk,PSV Eindhoven,1.45,2.84,Eredivisie
+2021-12-21,Vitesse,Zwolle,1.89,2.0,Eredivisie
+2021-12-21,AZ Alkmaar,Groningen,1.74,2.19,Eredivisie
+2021-12-22,Heerenveen,Feyenoord,1.54,2.6,Eredivisie
+2021-12-22,Willem II,Nijmegen,2.12,1.78,Eredivisie
+2021-12-22,Heracles,Cambuur,1.68,2.27,Eredivisie
+2021-12-22,Ajax,For Sittard,1.16,5.52,Eredivisie
+2021-12-22,Utrecht,Twente,2.0,1.89,Eredivisie
+2021-12-23,PSV Eindhoven,Go Ahead Eagles,1.46,2.78,Eredivisie
+2021-12-23,Sparta Rotterdam,Waalwijk,1.98,1.91,Eredivisie
+2022-01-14,Zwolle,Willem II,2.16,1.71,Eredivisie
+2022-01-15,Nijmegen,Heracles,2.22,1.71,Eredivisie
+2022-01-15,Feyenoord,Vitesse,1.65,2.34,Eredivisie
+2022-01-15,Twente,Heerenveen,1.85,2.06,Eredivisie
+2022-01-15,Go Ahead Eagles,Waalwijk,1.96,1.93,Eredivisie
+2022-01-16,Utrecht,Ajax,1.49,2.73,Eredivisie
+2022-01-16,Cambuur,Sparta Rotterdam,1.81,2.08,Eredivisie
+2022-01-16,Groningen,PSV Eindhoven,1.74,2.18,Eredivisie
+2022-01-16,For Sittard,AZ Alkmaar,1.75,2.16,Eredivisie
+2022-01-22,Vitesse,Groningen,1.97,1.92,Eredivisie
+2022-01-22,AZ Alkmaar,Cambuur,1.44,2.86,Eredivisie
+2022-01-22,Heerenveen,Zwolle,1.77,2.13,Eredivisie
+2022-01-22,Willem II,Twente,2.21,1.72,Eredivisie
+2022-01-23,Nijmegen,Feyenoord,1.61,2.41,Eredivisie
+2022-01-23,Heracles,Go Ahead Eagles,2.08,1.82,Eredivisie
+2022-01-23,PSV Eindhoven,Ajax,1.65,2.34,Eredivisie
+2022-01-23,Sparta Rotterdam,Utrecht,1.82,2.06,Eredivisie
+2022-01-23,Waalwijk,For Sittard,2.01,1.88,Eredivisie
+2022-02-05,Utrecht,Cambuur,1.51,2.65,Eredivisie
+2022-02-05,For Sittard,Heerenveen,1.81,2.08,Eredivisie
+2022-02-05,PSV Eindhoven,AZ Alkmaar,1.94,1.94,Eredivisie
+2022-02-05,Zwolle,Nijmegen,1.81,2.08,Eredivisie
+2022-02-05,Twente,Vitesse,2.34,1.65,Eredivisie
+2022-02-06,Feyenoord,Sparta Rotterdam,1.48,2.71,Eredivisie
+2022-02-06,Groningen,Go Ahead Eagles,2.31,1.66,Eredivisie
+2022-02-06,Willem II,Waalwijk,1.92,1.97,Eredivisie
+2022-02-06,Ajax,Heracles,1.33,3.43,Eredivisie
+2022-02-11,Heracles,Utrecht,1.93,1.95,Eredivisie
+2022-02-12,Cambuur,Zwolle,1.79,2.11,Eredivisie
+2022-02-12,Groningen,For Sittard,2.15,1.76,Eredivisie
+2022-02-12,Vitesse,PSV Eindhoven,1.73,2.19,Eredivisie
+2022-02-13,Go Ahead Eagles,AZ Alkmaar,1.96,1.93,Eredivisie
+2022-02-13,Sparta Rotterdam,Willem II,2.2,1.73,Eredivisie
+2022-02-13,Heerenveen,Nijmegen,1.98,1.91,Eredivisie
+2022-02-13,Waalwijk,Feyenoord,1.51,2.63,Eredivisie
+2022-02-13,Ajax,Twente,1.41,3.01,Eredivisie
+2022-02-19,Nijmegen,Waalwijk,1.99,1.9,Eredivisie
+2022-02-19,Willem II,Ajax,1.35,3.28,Eredivisie
+2022-02-19,AZ Alkmaar,Heracles,1.76,2.15,Eredivisie
+2022-02-20,Zwolle,Groningen,2.24,1.7,Eredivisie
+2022-02-20,Feyenoord,Cambuur,1.27,3.86,Eredivisie
+2022-02-20,Twente,Go Ahead Eagles,2.0,1.88,Eredivisie
+2022-02-20,PSV Eindhoven,Heerenveen,1.34,3.4,Eredivisie
+2022-02-20,Utrecht,Vitesse,1.7,2.24,Eredivisie
+2022-02-25,Waalwijk,Twente,1.98,1.91,Eredivisie
+2022-02-26,Heracles,Zwolle,2.04,1.85,Eredivisie
+2022-02-26,Groningen,Willem II,2.35,1.65,Eredivisie
+2022-02-26,Cambuur,For Sittard,1.63,2.38,Eredivisie
+2022-02-27,AZ Alkmaar,Feyenoord,2.04,1.86,Eredivisie
+2022-02-27,Vitesse,Nijmegen,1.99,1.9,Eredivisie
+2022-02-27,Sparta Rotterdam,PSV Eindhoven,1.88,2.01,Eredivisie
+2022-02-27,Go Ahead Eagles,Ajax,1.36,3.22,Eredivisie
+2022-02-27,Heerenveen,Utrecht,1.86,2.03,Eredivisie
+2022-03-05,Willem II,Heerenveen,2.12,1.78,Eredivisie
+2022-03-05,Go Ahead Eagles,Utrecht,1.79,2.1,Eredivisie
+2022-03-05,Feyenoord,Groningen,1.44,2.9,Eredivisie
+2022-03-06,PSV Eindhoven,Heracles,1.43,2.89,Eredivisie
+2022-03-06,Twente,Cambuur,1.59,2.46,Eredivisie
+2022-03-06,Ajax,Waalwijk,1.17,5.19,Eredivisie
+2022-03-06,Nijmegen,AZ Alkmaar,1.98,1.91,Eredivisie
+2022-03-06,For Sittard,Zwolle,2.07,1.83,Eredivisie
+2022-03-11,Cambuur,Ajax,1.18,4.92,Eredivisie
+2022-03-12,Sparta Rotterdam,Go Ahead Eagles,2.24,1.7,Eredivisie
+2022-03-12,Groningen,Nijmegen,2.08,1.81,Eredivisie
+2022-03-12,Waalwijk,Heerenveen,1.92,1.97,Eredivisie
+2022-03-13,For Sittard,Willem II,1.99,1.89,Eredivisie
+2022-03-13,Heracles,Vitesse,1.92,1.97,Eredivisie
+2022-03-13,Utrecht,PSV Eindhoven,1.49,2.74,Eredivisie
+2022-03-13,Zwolle,Feyenoord,1.63,2.27,Eredivisie
+2022-03-13,AZ Alkmaar,Twente,2.0,1.88,Eredivisie
+2022-03-18,Heerenveen,Heracles,2.17,1.75,Eredivisie
+2022-03-19,Go Ahead Eagles,Cambuur,1.88,2.01,Eredivisie
+2022-03-19,Twente,Zwolle,1.92,1.97,Eredivisie
+2022-03-19,Nijmegen,Sparta Rotterdam,2.14,1.77,Eredivisie
+2022-03-20,Utrecht,Groningen,1.99,1.9,Eredivisie
+2022-03-20,Ajax,Feyenoord,1.44,2.9,Eredivisie
+2022-03-20,PSV Eindhoven,For Sittard,1.29,3.74,Eredivisie
+2022-03-20,Vitesse,Waalwijk,1.74,2.18,Eredivisie
+2022-03-20,Willem II,AZ Alkmaar,2.02,1.87,Eredivisie
+2022-04-02,Groningen,Ajax,1.57,2.52,Eredivisie
+2022-04-02,Twente,PSV Eindhoven,1.82,2.07,Eredivisie
+2022-04-02,AZ Alkmaar,Vitesse,2.05,1.85,Eredivisie
+2022-04-02,Waalwijk,Utrecht,1.87,2.02,Eredivisie
+2022-04-02,Feyenoord,Willem II,1.41,2.99,Eredivisie
+2022-04-03,Zwolle,Go Ahead Eagles,2.26,1.69,Eredivisie
+2022-04-03,For Sittard,Heracles,1.99,1.9,Eredivisie
+2022-04-03,Sparta Rotterdam,Heerenveen,2.29,1.68,Eredivisie
+2022-04-03,Cambuur,Nijmegen,1.68,2.29,Eredivisie
+2022-04-08,Go Ahead Eagles,Willem II,2.12,1.78,Eredivisie
+2022-04-09,Utrecht,For Sittard,1.6,2.45,Eredivisie
+2022-04-09,Ajax,Sparta Rotterdam,1.33,3.42,Eredivisie
+2022-04-09,Nijmegen,Twente,1.85,2.04,Eredivisie
+2022-04-10,Heerenveen,Groningen,2.14,1.76,Eredivisie
+2022-04-10,PSV Eindhoven,Waalwijk,1.41,3.01,Eredivisie
+2022-04-10,Vitesse,Cambuur,1.55,2.57,Eredivisie
+2022-04-10,Heracles,Feyenoord,1.53,2.63,Eredivisie
+2022-04-10,Zwolle,AZ Alkmaar,1.96,1.93,Eredivisie
+2022-04-16,For Sittard,Sparta Rotterdam,2.15,1.76,Eredivisie
+2022-04-19,Vitesse,Sparta Rotterdam,2.08,1.83,Eredivisie
+2022-04-22,Twente,Sparta Rotterdam,2.1,1.79,Eredivisie
+2022-04-23,Nijmegen,Ajax,1.38,3.15,Eredivisie
+2022-04-23,AZ Alkmaar,Heerenveen,1.64,2.36,Eredivisie
+2022-04-23,Waalwijk,Zwolle,1.96,1.93,Eredivisie
+2022-04-23,Cambuur,PSV Eindhoven,1.32,3.53,Eredivisie
+2022-04-24,Willem II,Vitesse,2.06,1.84,Eredivisie
+2022-04-24,Feyenoord,Utrecht,1.46,2.83,Eredivisie
+2022-04-24,Groningen,Heracles,2.17,1.75,Eredivisie
+2022-04-24,For Sittard,Go Ahead Eagles,1.93,1.95,Eredivisie
+2022-04-29,Utrecht,Nijmegen,1.71,2.23,Eredivisie
+2022-04-30,Ajax,Zwolle,1.35,3.32,Eredivisie
+2022-04-30,Heracles,Twente,2.2,1.72,Eredivisie
+2022-04-30,Sparta Rotterdam,AZ Alkmaar,2.21,1.72,Eredivisie
+2022-05-01,Heerenveen,Cambuur,1.71,2.23,Eredivisie
+2022-05-01,Go Ahead Eagles,Vitesse,2.27,1.68,Eredivisie
+2022-05-01,PSV Eindhoven,Willem II,1.34,3.33,Eredivisie
+2022-05-01,For Sittard,Feyenoord,1.41,2.98,Eredivisie
+2022-05-01,Waalwijk,Groningen,2.12,1.78,Eredivisie
+2022-05-06,Cambuur,Waalwijk,1.77,2.14,Eredivisie
+2022-05-07,Twente,For Sittard,1.56,2.53,Eredivisie
+2022-05-07,Willem II,Heracles,2.19,1.73,Eredivisie
+2022-05-07,Zwolle,Utrecht,1.85,2.04,Eredivisie
+2022-05-07,Groningen,Sparta Rotterdam,2.31,1.67,Eredivisie
+2022-05-08,Nijmegen,Go Ahead Eagles,1.95,1.93,Eredivisie
+2022-05-08,AZ Alkmaar,Ajax,1.68,2.29,Eredivisie
+2022-05-08,Vitesse,Heerenveen,1.81,2.07,Eredivisie
+2022-05-08,Feyenoord,PSV Eindhoven,1.48,2.75,Eredivisie
+2022-05-11,Ajax,Heerenveen,1.27,3.87,Eredivisie
+2022-05-11,Cambuur,Willem II,1.78,2.13,Eredivisie
+2022-05-11,For Sittard,Vitesse,1.93,1.95,Eredivisie
+2022-05-11,Go Ahead Eagles,Feyenoord,1.56,2.53,Eredivisie
+2022-05-11,PSV Eindhoven,Nijmegen,1.28,3.8,Eredivisie
+2022-05-11,Sparta Rotterdam,Zwolle,1.96,1.93,Eredivisie
+2022-05-11,Twente,Groningen,1.86,2.03,Eredivisie
+2022-05-11,Utrecht,AZ Alkmaar,1.56,2.54,Eredivisie
+2022-05-11,Waalwijk,Heracles,2.2,1.72,Eredivisie
+2022-05-15,AZ Alkmaar,Waalwijk,1.35,3.29,Eredivisie
+2022-05-15,Feyenoord,Twente,1.31,3.64,Eredivisie
+2022-05-15,Groningen,Cambuur,1.63,2.38,Eredivisie
+2022-05-15,Heerenveen,Go Ahead Eagles,1.59,2.48,Eredivisie
+2022-05-15,Heracles,Sparta Rotterdam,2.36,1.64,Eredivisie
+2022-05-15,Nijmegen,For Sittard,1.53,2.61,Eredivisie
+2022-05-15,Vitesse,Ajax,1.38,3.18,Eredivisie
+2022-05-15,Willem II,Utrecht,1.59,2.46,Eredivisie
+2022-05-15,Zwolle,PSV Eindhoven,1.34,3.4,Eredivisie
+2022-08-05,Heerenveen,Sparta Rotterdam,2.01,1.88,Eredivisie
+2022-08-06,For Sittard,Ajax,1.36,3.24,Eredivisie
+2022-08-06,Cambuur,Excelsior,1.51,2.66,Eredivisie
+2022-08-06,PSV Eindhoven,FC Emmen,1.51,2.64,Eredivisie
+2022-08-06,Waalwijk,Utrecht,1.81,2.08,Eredivisie
+2022-08-07,Groningen,Volendam,1.63,2.39,Eredivisie
+2022-08-07,Nijmegen,Twente,1.9,2.0,Eredivisie
+2022-08-07,Vitesse,Feyenoord,1.69,2.26,Eredivisie
+2022-08-07,AZ Alkmaar,Go Ahead Eagles,1.8,2.09,Eredivisie
+2022-08-12,Excelsior,Vitesse,1.51,2.67,Eredivisie
+2022-08-13,Go Ahead Eagles,PSV Eindhoven,1.57,2.52,Eredivisie
+2022-08-13,FC Emmen,Waalwijk,1.93,1.96,Eredivisie
+2022-08-13,Utrecht,Cambuur,1.54,2.6,Eredivisie
+2022-08-13,Feyenoord,Heerenveen,1.47,2.81,Eredivisie
+2022-08-14,Volendam,Nijmegen,1.54,2.6,Eredivisie
+2022-08-14,Ajax,Groningen,1.27,3.9,Eredivisie
+2022-08-14,Twente,For Sittard,1.61,2.43,Eredivisie
+2022-08-14,Sparta Rotterdam,AZ Alkmaar,2.0,1.89,Eredivisie
+2022-08-20,Vitesse,Heerenveen,1.95,1.93,Eredivisie
+2022-08-20,For Sittard,Cambuur,1.61,2.43,Eredivisie
+2022-08-20,FC Emmen,Utrecht,1.88,2.01,Eredivisie
+2022-08-21,Groningen,Go Ahead Eagles,1.78,2.12,Eredivisie
+2022-08-21,Sparta Rotterdam,Ajax,1.43,2.91,Eredivisie
+2022-08-21,Waalwijk,Feyenoord,1.49,2.72,Eredivisie
+2022-08-26,Nijmegen,Groningen,1.91,1.98,Eredivisie
+2022-08-27,Go Ahead Eagles,Sparta Rotterdam,2.09,1.8,Eredivisie
+2022-08-27,Vitesse,Waalwijk,1.74,2.18,Eredivisie
+2022-08-27,Feyenoord,FC Emmen,1.53,2.6,Eredivisie
+2022-08-27,Heerenveen,For Sittard,1.67,2.29,Eredivisie
+2022-08-28,Utrecht,Ajax,1.39,3.13,Eredivisie
+2022-08-28,Excelsior,PSV Eindhoven,1.29,3.64,Eredivisie
+2022-08-28,Volendam,Twente,1.47,2.79,Eredivisie
+2022-08-28,Cambuur,AZ Alkmaar,1.65,2.32,Eredivisie
+2022-08-31,PSV Eindhoven,Volendam,1.15,5.65,Eredivisie
+2022-08-31,Twente,Excelsior,1.41,3.01,Eredivisie
+2022-09-01,AZ Alkmaar,Nijmegen,1.74,2.19,Eredivisie
+2022-09-02,For Sittard,Utrecht,1.58,2.48,Eredivisie
+2022-09-03,Ajax,Cambuur,1.18,5.23,Eredivisie
+2022-09-03,Twente,PSV Eindhoven,1.6,2.46,Eredivisie
+2022-09-03,Sparta Rotterdam,Volendam,1.62,2.41,Eredivisie
+2022-09-03,Go Ahead Eagles,Feyenoord,1.56,2.55,Eredivisie
+2022-09-04,Waalwijk,Excelsior,1.54,2.59,Eredivisie
+2022-09-04,FC Emmen,AZ Alkmaar,1.93,1.96,Eredivisie
+2022-09-04,Heerenveen,Nijmegen,1.9,1.99,Eredivisie
+2022-09-04,Groningen,Vitesse,1.93,1.95,Eredivisie
+2022-09-09,Volendam,Go Ahead Eagles,1.59,2.47,Eredivisie
+2022-09-10,Nijmegen,For Sittard,1.68,2.28,Eredivisie
+2022-09-10,Ajax,Heerenveen,1.38,3.16,Eredivisie
+2022-09-10,Excelsior,FC Emmen,1.61,2.43,Eredivisie
+2022-09-11,Utrecht,Vitesse,1.57,2.51,Eredivisie
+2022-09-11,Cambuur,Groningen,1.75,2.17,Eredivisie
+2022-09-11,PSV Eindhoven,Waalwijk,1.34,3.38,Eredivisie
+2022-09-11,AZ Alkmaar,Twente,1.8,2.09,Eredivisie
+2022-09-11,Feyenoord,Sparta Rotterdam,1.5,2.7,Eredivisie
+2022-09-16,Utrecht,Nijmegen,1.7,2.24,Eredivisie
+2022-09-17,Sparta Rotterdam,Groningen,2.07,1.83,Eredivisie
+2022-09-17,Vitesse,Volendam,1.39,3.16,Eredivisie
+2022-09-17,Waalwijk,Cambuur,1.69,2.26,Eredivisie
+2022-09-17,For Sittard,Excelsior,1.43,2.99,Eredivisie
+2022-09-18,Go Ahead Eagles,FC Emmen,1.93,1.96,Eredivisie
+2022-09-18,Heerenveen,Twente,2.0,1.89,Eredivisie
+2022-09-18,PSV Eindhoven,Feyenoord,1.56,2.54,Eredivisie
+2022-09-18,AZ Alkmaar,Ajax,1.72,2.2,Eredivisie
+2022-10-01,Cambuur,PSV Eindhoven,1.35,3.3,Eredivisie
+2022-10-01,Groningen,AZ Alkmaar,1.96,1.93,Eredivisie
+2022-10-01,Ajax,Go Ahead Eagles,1.22,4.43,Eredivisie
+2022-10-01,Twente,Vitesse,1.75,2.16,Eredivisie
+2022-10-02,For Sittard,Volendam,1.41,3.03,Eredivisie
+2022-10-02,Excelsior,Utrecht,1.43,2.95,Eredivisie
+2022-10-02,Nijmegen,Feyenoord,1.58,2.49,Eredivisie
+2022-10-02,Waalwijk,Sparta Rotterdam,1.9,1.98,Eredivisie
+2022-10-02,FC Emmen,Heerenveen,1.92,1.97,Eredivisie
+2022-10-07,Groningen,Waalwijk,1.93,1.95,Eredivisie
+2022-10-08,Volendam,Ajax,1.21,4.61,Eredivisie
+2022-10-08,Sparta Rotterdam,FC Emmen,2.17,1.75,Eredivisie
+2022-10-08,Nijmegen,Excelsior,1.57,2.53,Eredivisie
+2022-10-09,Go Ahead Eagles,Cambuur,1.82,2.07,Eredivisie
+2022-10-09,Feyenoord,Twente,1.66,2.32,Eredivisie
+2022-10-09,Utrecht,AZ Alkmaar,1.75,2.18,Eredivisie
+2022-10-09,Heerenveen,PSV Eindhoven,1.7,2.25,Eredivisie
+2022-10-09,Vitesse,For Sittard,1.59,2.5,Eredivisie
+2022-10-14,FC Emmen,Volendam,1.63,2.37,Eredivisie
+2022-10-15,For Sittard,Waalwijk,1.58,2.5,Eredivisie
+2022-10-15,Go Ahead Eagles,Heerenveen,2.23,1.71,Eredivisie
+2022-10-15,Cambuur,Vitesse,1.78,2.12,Eredivisie
+2022-10-16,Sparta Rotterdam,Nijmegen,2.23,1.71,Eredivisie
+2022-10-16,PSV Eindhoven,Utrecht,1.38,3.16,Eredivisie
+2022-10-16,Twente,Groningen,1.67,2.31,Eredivisie
+2022-10-16,AZ Alkmaar,Feyenoord,1.72,2.2,Eredivisie
+2022-10-16,Ajax,Excelsior,1.13,6.11,Eredivisie
+2022-10-22,Feyenoord,For Sittard,1.37,3.18,Eredivisie
+2022-10-22,Waalwijk,Ajax,1.36,3.27,Eredivisie
+2022-10-22,Vitesse,FC Emmen,1.9,1.99,Eredivisie
+2022-10-23,Excelsior,AZ Alkmaar,1.45,2.86,Eredivisie
+2022-10-23,Cambuur,Twente,1.81,2.08,Eredivisie
+2022-10-23,Groningen,PSV Eindhoven,1.5,2.66,Eredivisie
+2022-10-23,Nijmegen,Go Ahead Eagles,2.13,1.77,Eredivisie
+2022-10-23,Utrecht,Sparta Rotterdam,1.86,2.04,Eredivisie
+2022-10-23,Volendam,Heerenveen,1.56,2.54,Eredivisie
+2022-10-29,Heerenveen,Utrecht,1.87,2.02,Eredivisie
+2022-10-29,Sparta Rotterdam,For Sittard,1.81,2.08,Eredivisie
+2022-10-29,Go Ahead Eagles,Excelsior,1.51,2.67,Eredivisie
+2022-10-30,FC Emmen,Groningen,1.92,1.97,Eredivisie
+2022-10-30,PSV Eindhoven,Nijmegen,1.43,2.92,Eredivisie
+2022-10-30,Twente,Waalwijk,1.52,2.62,Eredivisie
+2022-10-30,AZ Alkmaar,Volendam,1.34,3.38,Eredivisie
+2022-11-04,Cambuur,Nijmegen,2.02,1.88,Eredivisie
+2022-11-05,Vitesse,Sparta Rotterdam,2.09,1.8,Eredivisie
+2022-11-05,For Sittard,FC Emmen,2.07,1.83,Eredivisie
+2022-11-05,Excelsior,Heerenveen,1.56,2.56,Eredivisie
+2022-11-06,Utrecht,Groningen,1.68,2.27,Eredivisie
+2022-11-06,Twente,Go Ahead Eagles,1.64,2.36,Eredivisie
+2022-11-06,Volendam,Feyenoord,1.3,3.73,Eredivisie
+2022-11-06,Ajax,PSV Eindhoven,1.45,2.85,Eredivisie
+2022-11-06,Waalwijk,AZ Alkmaar,1.72,2.21,Eredivisie
+2022-11-09,Ajax,Vitesse,1.28,3.8,Eredivisie
+2022-11-10,Feyenoord,Cambuur,1.39,3.11,Eredivisie
+2022-11-11,Sparta Rotterdam,Twente,2.01,1.88,Eredivisie
+2022-11-12,Volendam,Utrecht,1.46,2.81,Eredivisie
+2022-11-12,FC Emmen,Ajax,1.57,2.51,Eredivisie
+2022-11-12,PSV Eindhoven,AZ Alkmaar,1.5,2.68,Eredivisie
+2022-11-13,Nijmegen,Waalwijk,1.77,2.13,Eredivisie
+2022-11-13,Groningen,For Sittard,1.88,2.01,Eredivisie
+2022-11-13,Heerenveen,Cambuur,2.03,1.87,Eredivisie
+2022-11-13,Feyenoord,Excelsior,1.25,4.12,Eredivisie
+2022-11-13,Go Ahead Eagles,Vitesse,1.71,2.23,Eredivisie
+2023-01-06,Twente,FC Emmen,1.82,2.07,Eredivisie
+2023-01-07,Waalwijk,Heerenveen,1.9,1.99,Eredivisie
+2023-01-07,AZ Alkmaar,Vitesse,1.58,2.49,Eredivisie
+2023-01-07,For Sittard,Go Ahead Eagles,1.85,2.05,Eredivisie
+2023-01-07,PSV Eindhoven,Sparta Rotterdam,1.5,2.66,Eredivisie
+2023-01-08,Utrecht,Feyenoord,1.69,2.26,Eredivisie
+2023-01-08,Cambuur,Volendam,1.68,2.27,Eredivisie
+2023-01-08,Nijmegen,Ajax,1.6,2.46,Eredivisie
+2023-01-08,Excelsior,Groningen,1.72,2.21,Eredivisie
+2023-01-14,Heerenveen,AZ Alkmaar,2.05,1.85,Eredivisie
+2023-01-14,Volendam,Waalwijk,1.61,2.41,Eredivisie
+2023-01-14,Ajax,Twente,1.56,2.56,Eredivisie
+2023-01-14,Sparta Rotterdam,Excelsior,1.83,2.05,Eredivisie
+2023-01-15,Vitesse,Nijmegen,2.02,1.87,Eredivisie
+2023-01-15,For Sittard,PSV Eindhoven,1.54,2.59,Eredivisie
+2023-01-15,Go Ahead Eagles,Utrecht,1.77,2.14,Eredivisie
+2023-01-15,FC Emmen,Cambuur,2.25,1.7,Eredivisie
+2023-01-15,Groningen,Feyenoord,1.65,2.35,Eredivisie
+2023-01-20,Excelsior,Volendam,1.6,2.44,Eredivisie
+2023-01-21,Nijmegen,FC Emmen,2.16,1.75,Eredivisie
+2023-01-21,Cambuur,Sparta Rotterdam,2.4,1.62,Eredivisie
+2023-01-21,PSV Eindhoven,Vitesse,1.5,2.66,Eredivisie
+2023-01-22,Heerenveen,Groningen,2.12,1.78,Eredivisie
+2023-01-22,Feyenoord,Ajax,1.75,2.17,Eredivisie
+2023-01-22,Twente,Utrecht,1.76,2.17,Eredivisie
+2023-01-22,AZ Alkmaar,For Sittard,1.45,2.84,Eredivisie
+2023-01-24,FC Emmen,PSV Eindhoven,1.82,2.06,Eredivisie
+2023-01-24,Sparta Rotterdam,Waalwijk,1.98,1.91,Eredivisie
+2023-01-25,Go Ahead Eagles,AZ Alkmaar,1.81,2.14,Eredivisie
+2023-01-25,Vitesse,Twente,2.05,1.85,Eredivisie
+2023-01-25,For Sittard,Heerenveen,2.15,1.76,Eredivisie
+2023-01-25,Feyenoord,Nijmegen,1.6,2.46,Eredivisie
+2023-01-25,Utrecht,Excelsior,1.6,2.45,Eredivisie
+2023-01-26,Groningen,Cambuur,2.25,1.7,Eredivisie
+2023-01-26,Ajax,Volendam,1.21,4.68,Eredivisie
+2023-01-28,PSV Eindhoven,Go Ahead Eagles,1.58,2.47,Eredivisie
+2023-01-28,Waalwijk,FC Emmen,2.1,1.79,Eredivisie
+2023-01-28,Heerenveen,Vitesse,2.08,1.81,Eredivisie
+2023-01-28,Nijmegen,Sparta Rotterdam,2.34,1.65,Eredivisie
+2023-01-28,AZ Alkmaar,Utrecht,1.73,2.19,Eredivisie
+2023-01-29,Twente,Feyenoord,1.95,1.93,Eredivisie
+2023-01-29,Excelsior,Ajax,1.36,3.25,Eredivisie
+2023-01-29,Volendam,Groningen,1.75,2.16,Eredivisie
+2023-01-29,Cambuur,For Sittard,1.98,1.91,Eredivisie
+2023-02-01,Waalwijk,Go Ahead Eagles,2.03,1.87,Eredivisie
+2023-02-03,For Sittard,Sparta Rotterdam,2.22,1.71,Eredivisie
+2023-02-04,Volendam,AZ Alkmaar,1.47,2.81,Eredivisie
+2023-02-04,FC Emmen,Vitesse,2.2,1.73,Eredivisie
+2023-02-04,Utrecht,Heerenveen,1.84,2.06,Eredivisie
+2023-02-04,Excelsior,Waalwijk,1.68,2.28,Eredivisie
+2023-02-05,Cambuur,Ajax,1.48,2.74,Eredivisie
+2023-02-05,Feyenoord,PSV Eindhoven,1.83,2.06,Eredivisie
+2023-02-05,Go Ahead Eagles,Nijmegen,2.08,1.81,Eredivisie
+2023-02-05,Groningen,Twente,1.89,2.0,Eredivisie
+2023-02-10,AZ Alkmaar,Excelsior,1.47,2.75,Eredivisie
+2023-02-11,Nijmegen,Cambuur,1.93,1.96,Eredivisie
+2023-02-11,PSV Eindhoven,Groningen,1.45,2.82,Eredivisie
+2023-02-11,FC Emmen,For Sittard,2.11,1.79,Eredivisie
+2023-02-12,Sparta Rotterdam,Go Ahead Eagles,2.44,1.6,Eredivisie
+2023-02-12,Heerenveen,Feyenoord,1.72,2.21,Eredivisie
+2023-02-12,Vitesse,Utrecht,1.87,2.02,Eredivisie
+2023-02-12,Ajax,Waalwijk,1.36,3.27,Eredivisie
+2023-02-12,Twente,Volendam,1.52,2.61,Eredivisie
+2023-02-17,Waalwijk,For Sittard,1.78,2.12,Eredivisie
+2023-02-18,Volendam,Vitesse,1.71,2.23,Eredivisie
+2023-02-18,Groningen,FC Emmen,2.31,1.67,Eredivisie
+2023-02-18,Feyenoord,AZ Alkmaar,1.59,2.47,Eredivisie
+2023-02-19,Cambuur,Heerenveen,2.08,1.81,Eredivisie
+2023-02-19,Go Ahead Eagles,Twente,1.93,1.95,Eredivisie
+2023-02-19,Utrecht,PSV Eindhoven,1.82,2.07,Eredivisie
+2023-02-19,Ajax,Sparta Rotterdam,1.49,2.7,Eredivisie
+2023-02-19,Excelsior,Nijmegen,1.8,2.09,Eredivisie
+2023-02-24,Sparta Rotterdam,Utrecht,2.18,1.74,Eredivisie
+2023-02-25,Groningen,Excelsior,1.72,2.21,Eredivisie
+2023-02-25,Heerenveen,Waalwijk,1.85,2.04,Eredivisie
+2023-02-25,AZ Alkmaar,Cambuur,1.55,2.55,Eredivisie
+2023-02-25,Nijmegen,Volendam,1.66,2.31,Eredivisie
+2023-02-26,For Sittard,Feyenoord,1.54,2.6,Eredivisie
+2023-02-26,FC Emmen,Go Ahead Eagles,2.29,1.67,Eredivisie
+2023-02-26,Vitesse,Ajax,1.62,2.41,Eredivisie
+2023-02-26,PSV Eindhoven,Twente,1.81,2.08,Eredivisie
+2023-03-03,Utrecht,For Sittard,1.72,2.22,Eredivisie
+2023-03-03,Vitesse,AZ Alkmaar,1.93,1.96,Eredivisie
+2023-03-04,Volendam,FC Emmen,2.0,1.88,Eredivisie
+2023-03-04,Feyenoord,Groningen,1.39,3.07,Eredivisie
+2023-03-04,Twente,Heerenveen,1.9,1.99,Eredivisie
+2023-03-05,Excelsior,Sparta Rotterdam,2.08,1.81,Eredivisie
+2023-03-05,Waalwijk,PSV Eindhoven,1.47,2.79,Eredivisie
+2023-03-05,Ajax,Nijmegen,1.47,2.76,Eredivisie
+2023-03-05,Cambuur,Go Ahead Eagles,2.08,1.81,Eredivisie
+2023-03-11,FC Emmen,Excelsior,1.94,1.94,Eredivisie
+2023-03-11,For Sittard,Twente,1.95,1.93,Eredivisie
+2023-03-11,AZ Alkmaar,Groningen,1.7,2.24,Eredivisie
+2023-03-11,Sparta Rotterdam,Vitesse,2.17,1.75,Eredivisie
+2023-03-12,Nijmegen,Utrecht,1.79,2.1,Eredivisie
+2023-03-12,Heerenveen,Ajax,1.56,2.53,Eredivisie
+2023-03-12,PSV Eindhoven,Cambuur,1.37,3.17,Eredivisie
+2023-03-12,Feyenoord,Volendam,1.31,3.58,Eredivisie
+2023-03-17,Volendam,For Sittard,1.66,2.32,Eredivisie
+2023-03-18,Utrecht,Go Ahead Eagles,1.79,2.11,Eredivisie
+2023-03-18,FC Emmen,Sparta Rotterdam,2.46,1.6,Eredivisie
+2023-03-18,Waalwijk,Nijmegen,1.85,2.04,Eredivisie
+2023-03-19,Groningen,Heerenveen,2.02,1.87,Eredivisie
+2023-03-19,Ajax,Feyenoord,1.73,2.19,Eredivisie
+2023-03-19,Excelsior,Cambuur,1.71,2.23,Eredivisie
+2023-03-19,Vitesse,PSV Eindhoven,1.68,2.31,Eredivisie
+2023-03-19,Twente,AZ Alkmaar,1.95,1.93,Eredivisie
+2023-04-01,AZ Alkmaar,Heerenveen,1.76,2.15,Eredivisie
+2023-04-01,Excelsior,Twente,1.53,2.62,Eredivisie
+2023-04-01,Cambuur,FC Emmen,2.2,1.72,Eredivisie
+2023-04-01,Nijmegen,PSV Eindhoven,1.62,2.41,Eredivisie
+2023-04-01,Waalwijk,Vitesse,1.8,2.09,Eredivisie
+2023-04-02,Go Ahead Eagles,Ajax,1.53,2.63,Eredivisie
+2023-04-02,Sparta Rotterdam,Feyenoord,1.8,2.1,Eredivisie
+2023-04-02,Utrecht,Volendam,1.54,2.59,Eredivisie
+2023-04-02,For Sittard,Groningen,1.96,1.93,Eredivisie
+2023-04-07,Groningen,Utrecht,1.9,1.99,Eredivisie
+2023-04-08,Vitesse,Go Ahead Eagles,1.99,1.9,Eredivisie
+2023-04-08,AZ Alkmaar,Sparta Rotterdam,1.95,1.93,Eredivisie
+2023-04-08,PSV Eindhoven,Excelsior,1.2,4.62,Eredivisie
+2023-04-08,Heerenveen,Volendam,1.72,2.22,Eredivisie
+2023-04-09,Twente,Cambuur,1.49,2.68,Eredivisie
+2023-04-09,FC Emmen,Nijmegen,2.07,1.81,Eredivisie
+2023-04-09,Ajax,For Sittard,1.27,3.78,Eredivisie
+2023-04-09,Feyenoord,Waalwijk,1.29,3.75,Eredivisie
+2023-04-14,Excelsior,Go Ahead Eagles,1.88,2.01,Eredivisie
+2023-04-15,Waalwijk,Groningen,1.8,2.09,Eredivisie
+2023-04-15,Sparta Rotterdam,Heerenveen,2.08,1.83,Eredivisie
+2023-04-16,Nijmegen,Vitesse,1.85,2.04,Eredivisie
+2023-04-16,Utrecht,Twente,1.93,1.96,Eredivisie
+2023-04-16,Volendam,PSV Eindhoven,1.33,3.43,Eredivisie
+2023-04-16,Cambuur,Feyenoord,1.39,3.09,Eredivisie
+2023-04-16,Ajax,FC Emmen,1.34,3.39,Eredivisie
+2023-04-16,For Sittard,AZ Alkmaar,1.82,2.07,Eredivisie
+2023-04-19,Go Ahead Eagles,Waalwijk,1.65,2.34,Eredivisie
+2023-04-21,Volendam,Cambuur,1.5,2.69,Eredivisie
+2023-04-22,Heerenveen,FC Emmen,1.89,2.0,Eredivisie
+2023-04-22,Vitesse,Excelsior,1.51,2.63,Eredivisie
+2023-04-23,Twente,Sparta Rotterdam,1.68,2.28,Eredivisie
+2023-04-23,Go Ahead Eagles,For Sittard,1.73,2.2,Eredivisie
+2023-04-23,PSV Eindhoven,Ajax,1.6,2.47,Eredivisie
+2023-04-23,Feyenoord,Utrecht,1.43,2.93,Eredivisie
+2023-04-23,AZ Alkmaar,Waalwijk,1.48,2.76,Eredivisie
+2023-04-25,Groningen,Nijmegen,1.97,1.92,Eredivisie
+2023-05-05,Waalwijk,Volendam,1.46,2.82,Eredivisie
+2023-05-06,Sparta Rotterdam,PSV Eindhoven,1.57,2.52,Eredivisie
+2023-05-06,Cambuur,Utrecht,1.64,2.36,Eredivisie
+2023-05-06,Nijmegen,Heerenveen,1.78,2.12,Eredivisie
+2023-05-06,Ajax,AZ Alkmaar,1.6,2.45,Eredivisie
+2023-05-07,FC Emmen,Twente,1.79,2.11,Eredivisie
+2023-05-07,Excelsior,Feyenoord,1.37,3.18,Eredivisie
+2023-05-07,Go Ahead Eagles,Groningen,1.78,2.12,Eredivisie
+2023-05-07,For Sittard,Vitesse,1.78,2.12,Eredivisie
+2023-05-12,Twente,Nijmegen,1.49,2.74,Eredivisie
+2023-05-13,Volendam,Sparta Rotterdam,1.68,2.28,Eredivisie
+2023-05-13,Heerenveen,Excelsior,1.64,2.35,Eredivisie
+2023-05-13,Utrecht,Waalwijk,1.55,2.54,Eredivisie
+2023-05-14,Vitesse,Cambuur,1.44,2.87,Eredivisie
+2023-05-14,Feyenoord,Go Ahead Eagles,1.38,3.16,Eredivisie
+2023-05-14,AZ Alkmaar,FC Emmen,1.53,2.62,Eredivisie
+2023-05-14,PSV Eindhoven,For Sittard,1.22,4.47,Eredivisie
+2023-05-14,Groningen,Ajax,1.37,3.14,Eredivisie
+2023-05-21,Ajax,Utrecht,1.42,2.96,Eredivisie
+2023-05-21,Excelsior,For Sittard,1.71,2.23,Eredivisie
+2023-05-21,FC Emmen,Feyenoord,1.53,2.65,Eredivisie
+2023-05-21,Go Ahead Eagles,Volendam,1.57,2.54,Eredivisie
+2023-05-21,Nijmegen,AZ Alkmaar,1.62,2.41,Eredivisie
+2023-05-21,PSV Eindhoven,Heerenveen,1.37,3.21,Eredivisie
+2023-05-21,Sparta Rotterdam,Cambuur,1.58,2.5,Eredivisie
+2023-05-21,Vitesse,Groningen,1.65,2.34,Eredivisie
+2023-05-21,Waalwijk,Twente,1.48,2.76,Eredivisie
+2023-05-28,AZ Alkmaar,PSV Eindhoven,1.67,2.3,Eredivisie
+2023-05-28,Cambuur,Waalwijk,1.43,2.95,Eredivisie
+2023-05-28,Feyenoord,Vitesse,1.26,4.08,Eredivisie
+2023-05-28,For Sittard,Nijmegen,1.42,2.98,Eredivisie
+2023-05-28,Groningen,Sparta Rotterdam,1.68,2.27,Eredivisie
+2023-05-28,Heerenveen,Go Ahead Eagles,1.8,2.09,Eredivisie
+2023-05-28,Twente,Ajax,1.4,3.07,Eredivisie
+2023-05-28,Utrecht,FC Emmen,1.35,3.29,Eredivisie
+2023-05-28,Volendam,Excelsior,1.33,3.46,Eredivisie
+2023-08-11,Volendam,Vitesse,1.59,2.48,Eredivisie
+2023-08-12,PSV Eindhoven,Utrecht,1.45,2.86,Eredivisie
+2023-08-12,Heerenveen,Waalwijk,1.59,2.47,Eredivisie
+2023-08-12,Ajax,Heracles,1.37,3.21,Eredivisie
+2023-08-12,Zwolle,Sparta Rotterdam,1.78,2.12,Eredivisie
+2023-08-13,Nijmegen,Excelsior,1.58,2.49,Eredivisie
+2023-08-13,AZ Alkmaar,Go Ahead Eagles,1.76,2.15,Eredivisie
+2023-08-13,Feyenoord,For Sittard,1.39,3.11,Eredivisie
+2023-08-13,Almere City,Twente,1.78,2.13,Eredivisie
+2023-08-18,Heracles,Nijmegen,1.75,2.17,Eredivisie
+2023-08-19,Excelsior,Ajax,1.38,3.18,Eredivisie
+2023-08-19,Vitesse,PSV Eindhoven,1.64,2.36,Eredivisie
+2023-08-19,For Sittard,Almere City,1.74,2.19,Eredivisie
+2023-08-19,Go Ahead Eagles,Volendam,1.51,2.66,Eredivisie
+2023-08-20,Utrecht,Heerenveen,1.67,2.3,Eredivisie
+2023-08-20,Sparta Rotterdam,Feyenoord,1.63,2.39,Eredivisie
+2023-08-20,Twente,Zwolle,1.52,2.65,Eredivisie
+2023-08-20,Waalwijk,AZ Alkmaar,1.62,2.41,Eredivisie
+2023-08-26,Nijmegen,Waalwijk,1.61,2.43,Eredivisie
+2023-08-26,Excelsior,For Sittard,1.71,2.23,Eredivisie
+2023-08-27,Zwolle,Utrecht,1.6,2.46,Eredivisie
+2023-08-27,Feyenoord,Almere City,1.29,3.74,Eredivisie
+2023-08-27,Heerenveen,Sparta Rotterdam,1.75,2.16,Eredivisie
+2023-09-01,Sparta Rotterdam,Nijmegen,1.76,2.14,Eredivisie
+2023-09-02,Almere City,Zwolle,1.68,2.29,Eredivisie
+2023-09-02,Go Ahead Eagles,Heerenveen,1.72,2.21,Eredivisie
+2023-09-02,Waalwijk,PSV Eindhoven,1.29,3.75,Eredivisie
+2023-09-02,Heracles,Excelsior,1.61,2.42,Eredivisie
+2023-09-03,Utrecht,Feyenoord,1.56,2.56,Eredivisie
+2023-09-03,For Sittard,Ajax,1.6,2.44,Eredivisie
+2023-09-03,Volendam,Twente,1.45,2.87,Eredivisie
+2023-09-03,Vitesse,AZ Alkmaar,1.78,2.12,Eredivisie
+2023-09-16,Feyenoord,Heerenveen,1.31,3.57,Eredivisie
+2023-09-16,Vitesse,Waalwijk,1.56,2.56,Eredivisie
+2023-09-16,For Sittard,Volendam,1.55,2.57,Eredivisie
+2023-09-16,PSV Eindhoven,Nijmegen,1.29,3.71,Eredivisie
+2023-09-16,Heracles,Utrecht,1.71,2.23,Eredivisie
+2023-09-17,Zwolle,Go Ahead Eagles,1.7,2.24,Eredivisie
+2023-09-17,Excelsior,Almere City,1.63,2.39,Eredivisie
+2023-09-17,Twente,Ajax,1.68,2.29,Eredivisie
+2023-09-17,AZ Alkmaar,Sparta Rotterdam,1.79,2.11,Eredivisie
+2023-09-22,Go Ahead Eagles,For Sittard,1.79,2.11,Eredivisie
+2023-09-23,Volendam,Heracles,1.65,2.33,Eredivisie
+2023-09-23,Nijmegen,Utrecht,1.81,2.08,Eredivisie
+2023-09-23,Almere City,PSV Eindhoven,1.36,3.24,Eredivisie
+2023-09-23,Heerenveen,Excelsior,1.57,2.51,Eredivisie
+2023-09-24,Sparta Rotterdam,Vitesse,1.93,1.96,Eredivisie
+2023-09-24,Waalwijk,Twente,1.45,2.88,Eredivisie
+2023-09-24,Zwolle,AZ Alkmaar,1.74,2.18,Eredivisie
+2023-09-27,Ajax,Feyenoord,1.51,2.7,Eredivisie
+2023-09-27,PSV Eindhoven,Go Ahead Eagles,1.23,4.37,Eredivisie
+2023-09-27,Twente,Vitesse,1.6,2.45,Eredivisie
+2023-09-28,AZ Alkmaar,Heracles,1.47,2.77,Eredivisie
+2023-09-30,Feyenoord,Go Ahead Eagles,1.3,3.66,Eredivisie
+2023-09-30,PSV Eindhoven,Volendam,1.1,7.38,Eredivisie
+2023-09-30,Utrecht,Almere City,1.64,2.36,Eredivisie
+2023-09-30,Twente,Heerenveen,1.63,2.39,Eredivisie
+2023-10-01,Nijmegen,Vitesse,1.81,2.08,Eredivisie
+2023-10-01,Excelsior,Sparta Rotterdam,1.87,2.02,Eredivisie
+2023-10-01,Heracles,Zwolle,1.64,2.37,Eredivisie
+2023-10-01,AZ Alkmaar,For Sittard,1.64,2.36,Eredivisie
+2023-10-06,Volendam,Utrecht,1.53,2.6,Eredivisie
+2023-10-07,Heerenveen,Nijmegen,1.96,1.93,Eredivisie
+2023-10-07,Almere City,Waalwijk,1.69,2.26,Eredivisie
+2023-10-07,Go Ahead Eagles,Heracles,1.63,2.38,Eredivisie
+2023-10-07,Vitesse,Excelsior,1.74,2.18,Eredivisie
+2023-10-08,Zwolle,Feyenoord,1.36,3.23,Eredivisie
+2023-10-08,Ajax,AZ Alkmaar,1.69,2.26,Eredivisie
+2023-10-08,For Sittard,Twente,1.76,2.15,Eredivisie
+2023-10-08,Sparta Rotterdam,PSV Eindhoven,1.43,2.96,Eredivisie
+2023-10-21,PSV Eindhoven,For Sittard,1.3,3.66,Eredivisie
+2023-10-21,Waalwijk,Volendam,1.57,2.51,Eredivisie
+2023-10-21,Nijmegen,Almere City,1.76,2.14,Eredivisie
+2023-10-21,AZ Alkmaar,Heerenveen,1.64,2.36,Eredivisie
+2023-10-21,Feyenoord,Vitesse,1.31,3.54,Eredivisie
+2023-10-22,Utrecht,Ajax,1.61,2.42,Eredivisie
+2023-10-22,Excelsior,Zwolle,1.63,2.37,Eredivisie
+2023-10-22,Heracles,Twente,1.66,2.32,Eredivisie
+2023-10-22,Go Ahead Eagles,Sparta Rotterdam,1.69,2.27,Eredivisie
+2023-10-27,Vitesse,Zwolle,1.68,2.29,Eredivisie
+2023-10-28,Heerenveen,Heracles,1.71,2.22,Eredivisie
+2023-10-28,Almere City,Go Ahead Eagles,1.74,2.18,Eredivisie
+2023-10-28,Sparta Rotterdam,Waalwijk,1.74,2.18,Eredivisie
+2023-10-28,For Sittard,Utrecht,1.81,2.08,Eredivisie
+2023-10-29,Twente,Feyenoord,1.7,2.24,Eredivisie
+2023-10-29,PSV Eindhoven,Ajax,1.35,3.37,Eredivisie
+2023-10-29,Volendam,Excelsior,1.61,2.42,Eredivisie
+2023-11-02,Ajax,Volendam,1.21,4.65,Eredivisie
+2023-11-04,Heracles,PSV Eindhoven,1.3,3.67,Eredivisie
+2023-11-04,Excelsior,AZ Alkmaar,1.52,2.63,Eredivisie
+2023-11-04,Waalwijk,Feyenoord,1.29,3.7,Eredivisie
+2023-11-04,Go Ahead Eagles,Vitesse,1.73,2.19,Eredivisie
+2023-11-05,Utrecht,Twente,1.85,2.05,Eredivisie
+2023-11-05,Nijmegen,Volendam,1.52,2.64,Eredivisie
+2023-11-05,Zwolle,For Sittard,1.87,2.02,Eredivisie
+2023-11-05,Ajax,Heerenveen,1.4,3.03,Eredivisie
+2023-11-05,Sparta Rotterdam,Almere City,1.82,2.06,Eredivisie
+2023-11-10,For Sittard,Heracles,1.81,2.08,Eredivisie
+2023-11-11,Waalwijk,Go Ahead Eagles,1.67,2.3,Eredivisie
+2023-11-11,Twente,Nijmegen,1.66,2.33,Eredivisie
+2023-11-11,Vitesse,Heerenveen,2.09,1.82,Eredivisie
+2023-11-12,PSV Eindhoven,Zwolle,1.18,5.0,Eredivisie
+2023-11-12,Almere City,Ajax,1.46,2.82,Eredivisie
+2023-11-12,Volendam,Sparta Rotterdam,1.65,2.33,Eredivisie
+2023-11-12,Feyenoord,AZ Alkmaar,1.67,2.3,Eredivisie
+2023-11-12,Utrecht,Excelsior,1.58,2.49,Eredivisie
+2023-11-25,Excelsior,Feyenoord,1.32,3.48,Eredivisie
+2023-11-25,Heerenveen,For Sittard,2.03,1.86,Eredivisie
+2023-11-25,Twente,PSV Eindhoven,1.65,2.33,Eredivisie
+2023-11-25,Ajax,Vitesse,1.36,3.22,Eredivisie
+2023-11-25,Zwolle,Waalwijk,1.75,2.19,Eredivisie
+2023-11-26,Almere City,Heracles,1.7,2.24,Eredivisie
+2023-11-26,AZ Alkmaar,Volendam,1.44,2.88,Eredivisie
+2023-11-26,Nijmegen,Go Ahead Eagles,1.78,2.11,Eredivisie
+2023-11-26,Sparta Rotterdam,Utrecht,1.96,1.93,Eredivisie
+2023-12-01,Heerenveen,Almere City,1.74,2.19,Eredivisie
+2023-12-02,Volendam,Zwolle,1.56,2.55,Eredivisie
+2023-12-02,For Sittard,Vitesse,1.91,1.98,Eredivisie
+2023-12-02,Waalwijk,Excelsior,1.68,2.28,Eredivisie
+2023-12-02,Heracles,Sparta Rotterdam,1.72,2.21,Eredivisie
+2023-12-03,Feyenoord,PSV Eindhoven,1.53,2.61,Eredivisie
+2023-12-03,Go Ahead Eagles,Twente,1.8,2.09,Eredivisie
+2023-12-03,Nijmegen,Ajax,1.47,2.78,Eredivisie
+2023-12-03,Utrecht,AZ Alkmaar,2.02,1.87,Eredivisie
+2023-12-06,AZ Alkmaar,Nijmegen,1.57,2.49,Eredivisie
+2023-12-06,Waalwijk,Ajax,1.42,2.97,Eredivisie
+2023-12-07,PSV Eindhoven,Heerenveen,1.3,3.61,Eredivisie
+2023-12-07,Feyenoord,Volendam,1.13,6.38,Eredivisie
+2023-12-08,Twente,Excelsior,1.49,2.68,Eredivisie
+2023-12-09,Ajax,Sparta Rotterdam,1.46,2.85,Eredivisie
+2023-12-09,Zwolle,Nijmegen,1.69,2.26,Eredivisie
+2023-12-09,AZ Alkmaar,Almere City,1.58,2.47,Eredivisie
+2023-12-10,Go Ahead Eagles,Utrecht,1.76,2.15,Eredivisie
+2023-12-10,For Sittard,Waalwijk,1.8,2.09,Eredivisie
+2023-12-10,Vitesse,Heracles,1.78,2.12,Eredivisie
+2023-12-15,Nijmegen,For Sittard,1.93,1.95,Eredivisie
+2023-12-16,Utrecht,Waalwijk,1.63,2.35,Eredivisie
+2023-12-16,Excelsior,Go Ahead Eagles,1.62,2.41,Eredivisie
+2023-12-16,Heerenveen,Volendam,1.39,3.05,Eredivisie
+2023-12-17,Almere City,Vitesse,1.91,1.98,Eredivisie
+2023-12-17,Heracles,Feyenoord,1.34,3.33,Eredivisie
+2023-12-17,Sparta Rotterdam,Twente,1.88,2.02,Eredivisie
+2023-12-17,Ajax,Zwolle,1.28,3.71,Eredivisie
+2023-12-17,AZ Alkmaar,PSV Eindhoven,1.64,2.35,Eredivisie
+2024-01-12,Waalwijk,Heracles,1.85,2.04,Eredivisie
+2024-01-13,For Sittard,Sparta Rotterdam,2.03,1.86,Eredivisie
+2024-01-13,Twente,AZ Alkmaar,1.87,2.02,Eredivisie
+2024-01-13,Zwolle,Heerenveen,1.93,1.96,Eredivisie
+2024-01-13,PSV Eindhoven,Excelsior,1.17,5.18,Eredivisie
+2024-01-14,Volendam,Almere City,1.72,2.21,Eredivisie
+2024-01-14,Go Ahead Eagles,Ajax,1.47,2.78,Eredivisie
+2024-01-14,Vitesse,Utrecht,1.87,2.02,Eredivisie
+2024-01-14,Feyenoord,Nijmegen,1.29,3.73,Eredivisie
+2024-01-19,Excelsior,Heerenveen,1.79,2.11,Eredivisie
+2024-01-20,Nijmegen,Twente,1.7,2.25,Eredivisie
+2024-01-20,Heracles,Volendam,1.77,2.13,Eredivisie
+2024-01-20,AZ Alkmaar,Zwolle,1.55,2.57,Eredivisie
+2024-01-21,Utrecht,PSV Eindhoven,1.53,2.65,Eredivisie
+2024-01-21,Sparta Rotterdam,Go Ahead Eagles,1.7,2.24,Eredivisie
+2024-01-21,Vitesse,Feyenoord,1.4,3.03,Eredivisie
+2024-01-21,Ajax,Waalwijk,1.31,3.54,Eredivisie
+2024-01-24,Almere City,For Sittard,2.1,1.79,Eredivisie
+2024-01-26,Zwolle,Vitesse,1.97,1.92,Eredivisie
+2024-01-27,PSV Eindhoven,Almere City,1.32,3.49,Eredivisie
+2024-01-27,Waalwijk,Sparta Rotterdam,2.0,1.88,Eredivisie
+2024-01-27,Excelsior,Utrecht,1.75,2.16,Eredivisie
+2024-01-27,Heracles,Ajax,1.46,2.84,Eredivisie
+2024-01-28,Heerenveen,AZ Alkmaar,1.93,1.96,Eredivisie
+2024-01-28,Feyenoord,Twente,1.77,2.06,Eredivisie
+2024-01-28,Go Ahead Eagles,Nijmegen,1.7,2.15,Eredivisie
+2024-01-28,Volendam,For Sittard,2.08,1.82,Eredivisie
+2024-02-02,Almere City,Excelsior,2.04,1.85,Eredivisie
+2024-02-03,Twente,Waalwijk,1.57,2.48,Eredivisie
+2024-02-03,For Sittard,Heerenveen,2.18,1.74,Eredivisie
+2024-02-03,Ajax,PSV Eindhoven,1.42,2.97,Eredivisie
+2024-02-03,Nijmegen,Heracles,1.61,2.42,Eredivisie
+2024-02-04,Vitesse,Go Ahead Eagles,1.99,1.88,Eredivisie
+2024-02-04,AZ Alkmaar,Feyenoord,1.74,2.15,Eredivisie
+2024-02-04,Utrecht,Volendam,1.59,2.45,Eredivisie
+2024-02-04,Sparta Rotterdam,Zwolle,1.79,2.11,Eredivisie
+2024-02-09,Waalwijk,Nijmegen,1.78,2.12,Eredivisie
+2024-02-10,Excelsior,Twente,1.7,2.24,Eredivisie
+2024-02-10,Almere City,AZ Alkmaar,2.21,1.72,Eredivisie
+2024-02-10,Heracles,Vitesse,1.86,2.03,Eredivisie
+2024-02-11,Go Ahead Eagles,Zwolle,1.6,2.44,Eredivisie
+2024-02-11,Heerenveen,Ajax,1.45,2.85,Eredivisie
+2024-02-11,Utrecht,For Sittard,1.98,1.91,Eredivisie
+2024-02-11,Volendam,PSV Eindhoven,1.27,3.95,Eredivisie
+2024-02-11,Feyenoord,Sparta Rotterdam,1.44,2.85,Eredivisie
+2024-02-16,PSV Eindhoven,Heracles,1.2,4.7,Eredivisie
+2024-02-17,For Sittard,AZ Alkmaar,2.28,1.68,Eredivisie
+2024-02-17,Sparta Rotterdam,Excelsior,1.88,2.01,Eredivisie
+2024-02-17,Heerenveen,Go Ahead Eagles,1.76,2.14,Eredivisie
+2024-02-17,Zwolle,Almere City,1.93,1.95,Eredivisie
+2024-02-18,Twente,Utrecht,1.82,2.06,Eredivisie
+2024-02-18,Ajax,Nijmegen,1.47,2.81,Eredivisie
+2024-02-18,Vitesse,Volendam,1.75,2.16,Eredivisie
+2024-02-18,Feyenoord,Waalwijk,1.33,3.46,Eredivisie
+2024-02-23,Utrecht,Heracles,1.57,2.53,Eredivisie
+2024-02-24,Waalwijk,For Sittard,2.2,1.73,Eredivisie
+2024-02-24,Zwolle,PSV Eindhoven,1.43,2.93,Eredivisie
+2024-02-24,Nijmegen,Sparta Rotterdam,1.88,2.01,Eredivisie
+2024-02-25,Excelsior,Vitesse,1.73,2.2,Eredivisie
+2024-02-25,Almere City,Feyenoord,1.68,2.26,Eredivisie
+2024-02-25,Twente,Go Ahead Eagles,1.62,2.4,Eredivisie
+2024-02-25,AZ Alkmaar,Ajax,1.73,2.2,Eredivisie
+2024-02-25,Volendam,Heerenveen,1.68,2.28,Eredivisie
+2024-03-01,Volendam,Nijmegen,1.63,2.38,Eredivisie
+2024-03-02,Go Ahead Eagles,Waalwijk,1.71,2.22,Eredivisie
+2024-03-02,Vitesse,Twente,1.66,2.32,Eredivisie
+2024-03-02,Sparta Rotterdam,AZ Alkmaar,1.95,1.93,Eredivisie
+2024-03-03,Ajax,Utrecht,1.78,2.13,Eredivisie
+2024-03-03,Heerenveen,Zwolle,1.58,2.5,Eredivisie
+2024-03-03,PSV Eindhoven,Feyenoord,1.71,2.23,Eredivisie
+2024-03-03,For Sittard,Excelsior,1.85,2.05,Eredivisie
+2024-03-03,Heracles,Almere City,2.09,1.8,Eredivisie
+2024-03-08,Go Ahead Eagles,PSV Eindhoven,1.45,2.86,Eredivisie
+2024-03-09,Twente,Sparta Rotterdam,1.6,2.44,Eredivisie
+2024-03-09,Almere City,Utrecht,2.35,1.65,Eredivisie
+2024-03-09,Waalwijk,Vitesse,1.89,1.99,Eredivisie
+2024-03-10,AZ Alkmaar,Excelsior,1.43,2.9,Eredivisie
+2024-03-10,Ajax,For Sittard,1.86,2.03,Eredivisie
+2024-03-10,Zwolle,Volendam,1.55,2.58,Eredivisie
+2024-03-10,Nijmegen,Heerenveen,1.73,2.2,Eredivisie
+2024-03-10,Feyenoord,Heracles,1.23,4.28,Eredivisie
+2024-03-15,Heracles,Go Ahead Eagles,1.6,2.45,Eredivisie
+2024-03-16,For Sittard,Zwolle,1.89,2.0,Eredivisie
+2024-03-16,Excelsior,Waalwijk,1.78,2.12,Eredivisie
+2024-03-16,Vitesse,Almere City,2.11,1.79,Eredivisie
+2024-03-17,Volendam,AZ Alkmaar,1.4,3.04,Eredivisie
+2024-03-17,Heerenveen,Feyenoord,1.65,2.35,Eredivisie
+2024-03-17,Utrecht,Nijmegen,1.8,2.09,Eredivisie
+2024-03-17,Sparta Rotterdam,Ajax,1.72,2.21,Eredivisie
+2024-03-17,PSV Eindhoven,Twente,1.4,2.74,Eredivisie
+2024-03-30,Nijmegen,PSV Eindhoven,1.5,2.71,Eredivisie
+2024-03-30,Sparta Rotterdam,For Sittard,2.06,1.84,Eredivisie
+2024-03-30,Go Ahead Eagles,Excelsior,1.47,2.81,Eredivisie
+2024-03-30,Waalwijk,Heerenveen,1.74,2.18,Eredivisie
+2024-03-30,AZ Alkmaar,Vitesse,1.48,2.72,Eredivisie
+2024-03-31,Zwolle,Ajax,1.46,2.82,Eredivisie
+2024-03-31,Feyenoord,Utrecht,1.54,2.59,Eredivisie
+2024-03-31,Twente,Heracles,1.42,2.93,Eredivisie
+2024-03-31,Almere City,Volendam,1.71,2.23,Eredivisie
+2024-04-02,Vitesse,Sparta Rotterdam,1.81,2.09,Eredivisie
+2024-04-02,Excelsior,PSV Eindhoven,1.26,4.01,Eredivisie
+2024-04-02,For Sittard,Nijmegen,2.02,1.87,Eredivisie
+2024-04-03,Heracles,AZ Alkmaar,1.78,2.12,Eredivisie
+2024-04-03,Utrecht,Zwolle,1.71,2.22,Eredivisie
+2024-04-03,Heerenveen,Twente,1.76,2.14,Eredivisie
+2024-04-04,Volendam,Feyenoord,1.21,4.54,Eredivisie
+2024-04-04,Waalwijk,Almere City,1.96,1.93,Eredivisie
+2024-04-04,Ajax,Go Ahead Eagles,1.57,2.51,Eredivisie
+2024-04-06,Sparta Rotterdam,Heracles,1.58,2.5,Eredivisie
+2024-04-06,PSV Eindhoven,AZ Alkmaar,1.51,2.67,Eredivisie
+2024-04-06,Zwolle,Excelsior,1.75,2.17,Eredivisie
+2024-04-06,Twente,For Sittard,1.71,2.22,Eredivisie
+2024-04-07,Vitesse,Nijmegen,1.68,2.29,Eredivisie
+2024-04-07,Feyenoord,Ajax,1.38,3.16,Eredivisie
+2024-04-07,Go Ahead Eagles,Almere City,1.79,2.1,Eredivisie
+2024-04-07,Volendam,Waalwijk,1.62,2.42,Eredivisie
+2024-04-07,Heerenveen,Utrecht,2.12,1.78,Eredivisie
+2024-04-12,Excelsior,Volendam,1.52,2.64,Eredivisie
+2024-04-13,PSV Eindhoven,Vitesse,1.14,5.93,Eredivisie
+2024-04-13,AZ Alkmaar,Waalwijk,1.49,2.72,Eredivisie
+2024-04-13,Almere City,Sparta Rotterdam,1.91,1.97,Eredivisie
+2024-04-14,Heracles,Heerenveen,1.66,2.32,Eredivisie
+2024-04-14,For Sittard,Feyenoord,1.56,2.54,Eredivisie
+2024-04-14,Utrecht,Go Ahead Eagles,1.78,2.12,Eredivisie
+2024-04-14,Ajax,Twente,1.78,2.11,Eredivisie
+2024-04-14,Nijmegen,Zwolle,1.58,2.49,Eredivisie
+2024-04-24,Twente,Almere City,1.88,2.01,Eredivisie
+2024-04-24,Ajax,Excelsior,1.51,2.66,Eredivisie
+2024-04-25,Heerenveen,PSV Eindhoven,1.38,3.22,Eredivisie
+2024-04-25,Go Ahead Eagles,Feyenoord,1.61,2.42,Eredivisie
+2024-04-28,Nijmegen,AZ Alkmaar,1.73,2.2,Eredivisie
+2024-04-28,Zwolle,Heracles,1.54,2.61,Eredivisie
+2024-04-28,Sparta Rotterdam,Volendam,1.29,3.72,Eredivisie
+2024-04-28,Waalwijk,Utrecht,1.81,2.08,Eredivisie
+2024-04-28,Vitesse,For Sittard,1.79,2.1,Eredivisie
+2024-05-03,Almere City,Heerenveen,1.79,2.11,Eredivisie
+2024-05-03,For Sittard,Go Ahead Eagles,1.78,2.12,Eredivisie
+2024-05-05,Heracles,Waalwijk,1.52,2.64,Eredivisie
+2024-05-05,PSV Eindhoven,Sparta Rotterdam,1.22,4.45,Eredivisie
+2024-05-05,Utrecht,Vitesse,1.43,2.94,Eredivisie
+2024-05-05,Volendam,Ajax,1.3,3.66,Eredivisie
+2024-05-05,AZ Alkmaar,Twente,1.98,1.91,Eredivisie
+2024-05-05,Feyenoord,Zwolle,1.17,5.16,Eredivisie
+2024-05-06,Excelsior,Nijmegen,1.59,2.47,Eredivisie
+2024-05-12,Ajax,Almere City,1.48,2.72,Eredivisie
+2024-05-12,Excelsior,Heracles,1.41,3.05,Eredivisie
+2024-05-12,For Sittard,PSV Eindhoven,1.37,3.18,Eredivisie
+2024-05-12,Go Ahead Eagles,AZ Alkmaar,1.55,2.57,Eredivisie
+2024-05-12,Heerenveen,Vitesse,1.41,3.04,Eredivisie
+2024-05-12,Nijmegen,Feyenoord,1.51,2.66,Eredivisie
+2024-05-12,Twente,Volendam,1.13,5.61,Eredivisie
+2024-05-12,Utrecht,Sparta Rotterdam,1.61,2.41,Eredivisie
+2024-05-12,Waalwijk,Zwolle,1.45,2.86,Eredivisie
+2024-05-19,Almere City,Nijmegen,1.65,2.32,Eredivisie
+2024-05-19,AZ Alkmaar,Utrecht,1.46,2.78,Eredivisie
+2024-05-19,Feyenoord,Excelsior,1.21,4.47,Eredivisie
+2024-05-19,Heracles,For Sittard,1.52,2.61,Eredivisie
+2024-05-19,PSV Eindhoven,Waalwijk,1.14,6.86,Eredivisie
+2024-05-19,Sparta Rotterdam,Heerenveen,1.43,2.89,Eredivisie
+2024-05-19,Vitesse,Ajax,1.31,3.6,Eredivisie
+2024-05-19,Volendam,Go Ahead Eagles,1.31,3.57,Eredivisie
+2024-05-19,Zwolle,Twente,1.32,3.47,Eredivisie
+2024-08-09,Groningen,NAC Breda,1.81,2.09,Eredivisie
+2024-08-10,Feyenoord,Willem II,1.34,3.38,Eredivisie
+2024-08-10,Nijmegen,Twente,1.73,2.2,Eredivisie
+2024-08-10,Almere City,AZ Alkmaar,1.88,2.0,Eredivisie
+2024-08-10,PSV Eindhoven,Waalwijk,1.12,6.51,Eredivisie
+2024-08-11,Sparta Rotterdam,Heracles,1.46,2.83,Eredivisie
+2024-08-11,Go Ahead Eagles,For Sittard,1.91,1.98,Eredivisie
+2024-08-11,Utrecht,Zwolle,1.59,2.47,Eredivisie
+2024-08-11,Ajax,Heerenveen,1.38,3.18,Eredivisie
+2024-08-16,For Sittard,Almere City,2.03,1.86,Eredivisie
+2024-08-17,Heerenveen,Utrecht,1.69,2.25,Eredivisie
+2024-08-17,Twente,Sparta Rotterdam,1.66,2.32,Eredivisie
+2024-08-17,AZ Alkmaar,Nijmegen,1.61,2.44,Eredivisie
+2024-08-17,Waalwijk,Groningen,1.86,2.03,Eredivisie
+2024-08-18,Heracles,PSV Eindhoven,1.24,4.27,Eredivisie
+2024-08-18,Willem II,Go Ahead Eagles,1.88,2.01,Eredivisie
+2024-08-18,Zwolle,Feyenoord,1.34,3.29,Eredivisie
+2024-08-18,NAC Breda,Ajax,1.51,2.68,Eredivisie
+2024-08-24,Nijmegen,Zwolle,1.56,2.54,Eredivisie
+2024-08-24,Almere City,PSV Eindhoven,1.27,3.86,Eredivisie
+2024-08-24,NAC Breda,Utrecht,1.81,2.07,Eredivisie
+2024-08-25,Groningen,AZ Alkmaar,1.89,1.99,Eredivisie
+2024-08-25,Heracles,Willem II,2.03,1.86,Eredivisie
+2024-08-25,Sparta Rotterdam,Feyenoord,1.51,2.66,Eredivisie
+2024-08-25,Go Ahead Eagles,Waalwijk,1.61,2.43,Eredivisie
+2024-08-30,Waalwijk,AZ Alkmaar,1.65,2.34,Eredivisie
+2024-08-31,Almere City,Groningen,1.9,1.99,Eredivisie
+2024-08-31,For Sittard,Nijmegen,1.85,2.04,Eredivisie
+2024-08-31,Heerenveen,NAC Breda,1.64,2.36,Eredivisie
+2024-08-31,Willem II,Sparta Rotterdam,1.93,1.96,Eredivisie
+2024-09-01,Utrecht,Twente,1.85,2.05,Eredivisie
+2024-09-01,Zwolle,Heracles,1.81,2.08,Eredivisie
+2024-09-01,PSV Eindhoven,Go Ahead Eagles,1.21,4.66,Eredivisie
+2024-09-14,PSV Eindhoven,Nijmegen,1.27,3.86,Eredivisie
+2024-09-14,Twente,Zwolle,1.5,2.67,Eredivisie
+2024-09-14,Groningen,Feyenoord,1.82,2.06,Eredivisie
+2024-09-14,NAC Breda,For Sittard,2.02,1.87,Eredivisie
+2024-09-14,AZ Alkmaar,Heerenveen,1.54,2.57,Eredivisie
+2024-09-15,Sparta Rotterdam,Go Ahead Eagles,1.84,2.06,Eredivisie
+2024-09-15,Willem II,Waalwijk,1.87,2.02,Eredivisie
+2024-09-15,Heracles,Almere City,1.89,2.0,Eredivisie
+2024-09-17,Twente,Heerenveen,1.38,3.15,Eredivisie
+2024-09-18,Ajax,For Sittard,1.78,2.12,Eredivisie
+2024-09-20,Zwolle,AZ Alkmaar,1.58,2.48,Eredivisie
+2024-09-21,Utrecht,Willem II,1.86,2.04,Eredivisie
+2024-09-21,Waalwijk,Sparta Rotterdam,1.64,2.36,Eredivisie
+2024-09-21,Go Ahead Eagles,Ajax,1.63,2.38,Eredivisie
+2024-09-21,Nijmegen,Heracles,1.68,2.29,Eredivisie
+2024-09-22,Heerenveen,Groningen,1.7,2.25,Eredivisie
+2024-09-22,Almere City,Twente,1.62,2.41,Eredivisie
+2024-09-22,Feyenoord,NAC Breda,1.35,3.37,Eredivisie
+2024-09-22,For Sittard,PSV Eindhoven,1.44,2.86,Eredivisie
+2024-09-27,Heracles,Heerenveen,1.69,2.26,Eredivisie
+2024-09-28,Willem II,PSV Eindhoven,1.53,2.58,Eredivisie
+2024-09-28,Nijmegen,Feyenoord,1.7,2.25,Eredivisie
+2024-09-28,Sparta Rotterdam,For Sittard,1.88,2.02,Eredivisie
+2024-09-29,Zwolle,Almere City,1.75,2.17,Eredivisie
+2024-09-29,Groningen,Go Ahead Eagles,1.93,1.96,Eredivisie
+2024-09-29,Twente,NAC Breda,1.55,2.54,Eredivisie
+2024-09-29,Waalwijk,Ajax,1.43,2.93,Eredivisie
+2024-09-29,AZ Alkmaar,Utrecht,1.72,2.21,Eredivisie
+2024-10-04,Almere City,Willem II,2.3,1.67,Eredivisie
+2024-10-05,NAC Breda,Nijmegen,2.06,1.84,Eredivisie
+2024-10-05,PSV Eindhoven,Sparta Rotterdam,1.34,3.33,Eredivisie
+2024-10-05,Utrecht,Waalwijk,1.51,2.67,Eredivisie
+2024-10-06,Go Ahead Eagles,Heracles,1.68,2.29,Eredivisie
+2024-10-06,Feyenoord,Twente,1.68,2.27,Eredivisie
+2024-10-06,Heerenveen,Zwolle,1.58,2.57,Eredivisie
+2024-10-06,Ajax,Groningen,1.49,2.71,Eredivisie
+2024-10-06,For Sittard,AZ Alkmaar,1.88,2.02,Eredivisie
+2024-10-19,Sparta Rotterdam,Almere City,1.9,1.99,Eredivisie
+2024-10-19,AZ Alkmaar,PSV Eindhoven,1.6,2.47,Eredivisie
+2024-10-19,Nijmegen,Heerenveen,1.67,2.29,Eredivisie
+2024-10-19,Waalwijk,Twente,1.5,2.7,Eredivisie
+2024-10-19,Go Ahead Eagles,Feyenoord,1.76,2.15,Eredivisie
+2024-10-20,Willem II,For Sittard,2.52,1.57,Eredivisie
+2024-10-20,Groningen,Utrecht,1.93,1.96,Eredivisie
+2024-10-20,Heracles,Ajax,1.49,2.73,Eredivisie
+2024-10-20,Zwolle,NAC Breda,1.94,1.94,Eredivisie
+2024-10-25,Almere City,Nijmegen,2.03,1.86,Eredivisie
+2024-10-26,For Sittard,Groningen,2.19,1.73,Eredivisie
+2024-10-26,PSV Eindhoven,Zwolle,1.21,4.66,Eredivisie
+2024-10-26,NAC Breda,Waalwijk,1.81,2.08,Eredivisie
+2024-10-26,Heerenveen,Sparta Rotterdam,1.61,2.44,Eredivisie
+2024-10-27,Utrecht,Feyenoord,1.7,2.24,Eredivisie
+2024-10-27,Twente,Heracles,1.42,2.94,Eredivisie
+2024-10-27,Ajax,Willem II,1.72,2.22,Eredivisie
+2024-10-27,AZ Alkmaar,Go Ahead Eagles,1.81,2.08,Eredivisie
+2024-10-30,Feyenoord,Ajax,1.68,2.29,Eredivisie
+2024-11-02,Willem II,Twente,2.02,1.87,Eredivisie
+2024-11-02,Ajax,PSV Eindhoven,1.57,2.54,Eredivisie
+2024-11-02,Heracles,NAC Breda,1.96,1.93,Eredivisie
+2024-11-02,Feyenoord,AZ Alkmaar,1.85,2.04,Eredivisie
+2024-11-02,For Sittard,Heerenveen,1.97,1.92,Eredivisie
+2024-11-03,Go Ahead Eagles,Zwolle,1.64,2.29,Eredivisie
+2024-11-03,Nijmegen,Groningen,2.08,1.81,Eredivisie
+2024-11-03,Sparta Rotterdam,Utrecht,1.88,2.0,Eredivisie
+2024-11-03,Waalwijk,Almere City,1.85,2.04,Eredivisie
+2024-11-08,Utrecht,Heracles,1.72,2.21,Eredivisie
+2024-11-09,Groningen,Sparta Rotterdam,2.09,1.81,Eredivisie
+2024-11-09,Zwolle,For Sittard,2.07,1.83,Eredivisie
+2024-11-09,NAC Breda,PSV Eindhoven,1.62,2.43,Eredivisie
+2024-11-09,Waalwijk,Nijmegen,1.85,2.04,Eredivisie
+2024-11-10,Almere City,Feyenoord,1.75,2.14,Eredivisie
+2024-11-10,Heerenveen,Go Ahead Eagles,1.88,2.02,Eredivisie
+2024-11-10,Twente,Ajax,1.75,2.16,Eredivisie
+2024-11-10,AZ Alkmaar,Willem II,1.97,1.92,Eredivisie
+2024-11-23,Go Ahead Eagles,Almere City,1.81,2.07,Eredivisie
+2024-11-23,Feyenoord,Heerenveen,1.57,2.51,Eredivisie
+2024-11-23,Heracles,Waalwijk,1.72,2.2,Eredivisie
+2024-11-23,For Sittard,Twente,1.97,1.92,Eredivisie
+2024-11-23,PSV Eindhoven,Groningen,1.39,3.11,Eredivisie
+2024-11-24,Nijmegen,Utrecht,1.89,2.0,Eredivisie
+2024-11-24,Sparta Rotterdam,AZ Alkmaar,1.9,1.99,Eredivisie
+2024-11-24,Willem II,NAC Breda,2.4,1.62,Eredivisie
+2024-11-24,Ajax,Zwolle,1.31,3.54,Eredivisie
+2024-11-29,Heerenveen,Waalwijk,1.58,2.49,Eredivisie
+2024-11-30,NAC Breda,Almere City,1.91,1.98,Eredivisie
+2024-11-30,Groningen,Willem II,2.47,1.59,Eredivisie
+2024-11-30,Feyenoord,For Sittard,1.68,2.26,Eredivisie
+2024-11-30,Zwolle,Sparta Rotterdam,2.0,1.89,Eredivisie
+2024-12-01,Utrecht,PSV Eindhoven,1.44,2.91,Eredivisie
+2024-12-01,AZ Alkmaar,Heracles,1.57,2.51,Eredivisie
+2024-12-01,Twente,Go Ahead Eagles,1.68,2.27,Eredivisie
+2024-12-01,Nijmegen,Ajax,1.72,2.2,Eredivisie
+2024-12-04,Ajax,Utrecht,1.53,2.61,Eredivisie
+2024-12-06,PSV Eindhoven,Twente,1.35,3.32,Eredivisie
+2024-12-07,Go Ahead Eagles,Nijmegen,1.79,2.11,Eredivisie
+2024-12-07,Sparta Rotterdam,NAC Breda,1.97,1.92,Eredivisie
+2024-12-07,Waalwijk,Feyenoord,1.42,2.94,Eredivisie
+2024-12-07,Heracles,For Sittard,1.98,1.91,Eredivisie
+2024-12-08,Groningen,Zwolle,2.18,1.74,Eredivisie
+2024-12-08,AZ Alkmaar,Ajax,1.65,2.34,Eredivisie
+2024-12-08,Willem II,Heerenveen,2.27,1.68,Eredivisie
+2024-12-08,Almere City,Utrecht,1.86,2.04,Eredivisie
+2024-12-13,Zwolle,Willem II,2.17,1.75,Eredivisie
+2024-12-14,Heerenveen,PSV Eindhoven,1.33,3.32,Eredivisie
+2024-12-14,For Sittard,Waalwijk,1.78,2.12,Eredivisie
+2024-12-14,Feyenoord,Heracles,1.33,3.37,Eredivisie
+2024-12-15,Utrecht,Go Ahead Eagles,1.8,2.09,Eredivisie
+2024-12-15,Nijmegen,Sparta Rotterdam,1.92,1.97,Eredivisie
+2024-12-15,Twente,Groningen,1.62,2.39,Eredivisie
+2024-12-15,Ajax,Almere City,1.38,3.1,Eredivisie
+2024-12-15,NAC Breda,AZ Alkmaar,1.95,1.93,Eredivisie
+2024-12-20,Waalwijk,Zwolle,1.62,2.35,Eredivisie
+2024-12-21,Go Ahead Eagles,NAC Breda,1.67,2.31,Eredivisie
+2024-12-21,Almere City,Heerenveen,2.08,1.81,Eredivisie
+2024-12-21,AZ Alkmaar,Twente,1.86,2.03,Eredivisie
+2024-12-22,Sparta Rotterdam,Ajax,1.67,2.3,Eredivisie
+2024-12-22,PSV Eindhoven,Feyenoord,1.47,2.79,Eredivisie
+2024-12-22,Utrecht,For Sittard,1.83,2.05,Eredivisie
+2024-12-22,Willem II,Nijmegen,2.15,1.76,Eredivisie
+2025-01-10,For Sittard,Go Ahead Eagles,1.86,2.03,Eredivisie
+2025-01-11,Heracles,Sparta Rotterdam,2.06,1.84,Eredivisie
+2025-01-11,Ajax,Waalwijk,1.27,3.88,Eredivisie
+2025-01-11,Zwolle,Nijmegen,1.88,2.02,Eredivisie
+2025-01-11,PSV Eindhoven,AZ Alkmaar,1.46,2.8,Eredivisie
+2025-01-12,Twente,Willem II,1.7,2.22,Eredivisie
+2025-01-12,Feyenoord,Utrecht,1.47,2.79,Eredivisie
+2025-01-12,Groningen,Almere City,2.26,1.69,Eredivisie
+2025-01-12,NAC Breda,Heerenveen,2.08,1.82,Eredivisie
+2025-01-18,Zwolle,PSV Eindhoven,1.35,3.27,Eredivisie
+2025-01-18,Utrecht,AZ Alkmaar,1.9,1.99,Eredivisie
+2025-01-18,Willem II,Feyenoord,1.72,2.21,Eredivisie
+2025-01-18,Go Ahead Eagles,Groningen,1.68,2.27,Eredivisie
+2025-01-19,NAC Breda,Twente,1.83,2.06,Eredivisie
+2025-01-19,Almere City,Heracles,2.17,1.74,Eredivisie
+2025-01-19,Heerenveen,Ajax,1.64,2.35,Eredivisie
+2025-01-19,Nijmegen,For Sittard,1.79,2.08,Eredivisie
+2025-01-19,Sparta Rotterdam,Waalwijk,1.65,2.32,Eredivisie
+2025-01-24,Heracles,Utrecht,1.78,2.13,Eredivisie
+2025-01-25,PSV Eindhoven,NAC Breda,1.25,4.1,Eredivisie
+2025-01-25,Groningen,Heerenveen,2.27,1.69,Eredivisie
+2025-01-26,For Sittard,Zwolle,1.86,2.03,Eredivisie
+2025-01-26,Waalwijk,Willem II,2.01,1.88,Eredivisie
+2025-01-26,AZ Alkmaar,Sparta Rotterdam,1.87,2.02,Eredivisie
+2025-01-28,Heracles,Groningen,1.97,1.92,Eredivisie
+2025-01-31,NAC Breda,Heracles,1.83,2.06,Eredivisie
+2025-02-01,Zwolle,Utrecht,1.77,2.14,Eredivisie
+2025-02-01,Heerenveen,For Sittard,1.83,2.05,Eredivisie
+2025-02-01,Nijmegen,PSV Eindhoven,1.49,2.7,Eredivisie
+2025-02-02,Almere City,Waalwijk,1.88,2.01,Eredivisie
+2025-02-02,Ajax,Feyenoord,1.71,2.2,Eredivisie
+2025-02-02,Go Ahead Eagles,Twente,1.59,2.45,Eredivisie
+2025-02-02,Sparta Rotterdam,Groningen,2.01,1.88,Eredivisie
+2025-02-02,Willem II,AZ Alkmaar,2.19,1.74,Eredivisie
+2025-02-08,Heracles,Go Ahead Eagles,1.75,2.17,Eredivisie
+2025-02-08,PSV Eindhoven,Willem II,1.37,3.19,Eredivisie
+2025-02-08,Groningen,Nijmegen,2.4,1.62,Eredivisie
+2025-02-08,Feyenoord,Sparta Rotterdam,1.63,2.37,Eredivisie
+2025-02-09,Utrecht,Almere City,1.67,2.3,Eredivisie
+2025-02-09,For Sittard,Ajax,1.56,2.52,Eredivisie
+2025-02-09,Waalwijk,NAC Breda,1.65,2.33,Eredivisie
+2025-02-09,AZ Alkmaar,Zwolle,1.63,2.38,Eredivisie
+2025-02-09,Heerenveen,Twente,1.73,2.2,Eredivisie
+2025-02-14,Go Ahead Eagles,Sparta Rotterdam,1.75,2.16,Eredivisie
+2025-02-15,PSV Eindhoven,Utrecht,1.41,3.01,Eredivisie
+2025-02-15,NAC Breda,Feyenoord,1.69,2.26,Eredivisie
+2025-02-15,Willem II,Groningen,2.83,1.47,Eredivisie
+2025-02-16,Nijmegen,Almere City,1.74,2.17,Eredivisie
+2025-02-16,Twente,Waalwijk,1.38,3.15,Eredivisie
+2025-02-16,Zwolle,Heerenveen,1.93,1.95,Eredivisie
+2025-02-16,Ajax,Heracles,1.5,2.67,Eredivisie
+2025-02-22,Feyenoord,Almere City,1.5,2.64,Eredivisie
+2025-02-23,Ajax,Go Ahead Eagles,1.53,2.6,Eredivisie
+2025-02-23,Twente,Nijmegen,1.61,2.4,Eredivisie
+2025-02-23,AZ Alkmaar,For Sittard,1.64,2.31,Eredivisie
+2025-02-28,Waalwijk,For Sittard,1.73,2.2,Eredivisie
+2025-03-01,Utrecht,NAC Breda,1.68,2.27,Eredivisie
+2025-03-01,Go Ahead Eagles,PSV Eindhoven,1.35,3.31,Eredivisie
+2025-03-01,Groningen,Twente,2.16,1.75,Eredivisie
+2025-03-01,Feyenoord,Nijmegen,1.65,2.33,Eredivisie
+2025-03-02,Heerenveen,AZ Alkmaar,1.93,1.96,Eredivisie
+2025-03-02,Almere City,Ajax,1.63,2.38,Eredivisie
+2025-03-02,Heracles,Zwolle,1.89,2.0,Eredivisie
+2025-03-02,Sparta Rotterdam,Willem II,2.01,1.88,Eredivisie
+2025-03-07,NAC Breda,Sparta Rotterdam,1.98,1.93,Eredivisie
+2025-03-08,For Sittard,Heracles,1.85,2.04,Eredivisie
+2025-03-08,PSV Eindhoven,Heerenveen,1.31,3.57,Eredivisie
+2025-03-09,Willem II,Utrecht,2.05,1.85,Eredivisie
+2025-03-09,Nijmegen,Go Ahead Eagles,1.77,2.14,Eredivisie
+2025-03-09,Zwolle,Ajax,1.76,2.15,Eredivisie
+2025-03-09,Twente,Almere City,1.65,2.31,Eredivisie
+2025-03-14,Almere City,NAC Breda,1.95,1.93,Eredivisie
+2025-03-15,Utrecht,Nijmegen,1.87,2.02,Eredivisie
+2025-03-15,Sparta Rotterdam,Zwolle,1.89,1.99,Eredivisie
+2025-03-15,Waalwijk,PSV Eindhoven,1.29,3.67,Eredivisie
+2025-03-15,Heerenveen,Heracles,1.93,1.96,Eredivisie
+2025-03-16,Go Ahead Eagles,Willem II,1.69,2.26,Eredivisie
+2025-03-16,Groningen,For Sittard,2.32,1.66,Eredivisie
+2025-03-16,Twente,Feyenoord,2.02,1.87,Eredivisie
+2025-03-16,Ajax,AZ Alkmaar,1.88,2.01,Eredivisie
+2025-03-29,NAC Breda,Groningen,2.33,1.65,Eredivisie
+2025-03-29,For Sittard,Sparta Rotterdam,2.17,1.75,Eredivisie
+2025-03-29,Willem II,Almere City,2.22,1.71,Eredivisie
+2025-03-29,Nijmegen,AZ Alkmaar,1.99,1.9,Eredivisie
+2025-03-29,Zwolle,Waalwijk,1.72,2.2,Eredivisie
+2025-03-30,Utrecht,Heerenveen,1.75,2.16,Eredivisie
+2025-03-30,Heracles,Twente,1.89,2.0,Eredivisie
+2025-03-30,PSV Eindhoven,Ajax,1.43,2.94,Eredivisie
+2025-03-30,Feyenoord,Go Ahead Eagles,1.48,2.76,Eredivisie
+2025-04-01,AZ Alkmaar,Waalwijk,1.51,2.63,Eredivisie
+2025-04-02,Feyenoord,Groningen,1.91,1.98,Eredivisie
+2025-04-04,Heerenveen,Willem II,1.85,2.05,Eredivisie
+2025-04-05,AZ Alkmaar,Feyenoord,1.88,2.0,Eredivisie
+2025-04-05,Twente,For Sittard,1.67,2.3,Eredivisie
+2025-04-05,Groningen,PSV Eindhoven,1.65,2.33,Eredivisie
+2025-04-05,Almere City,Zwolle,2.04,1.85,Eredivisie
+2025-04-06,Waalwijk,Heracles,1.75,2.17,Eredivisie
+2025-04-06,Go Ahead Eagles,Utrecht,1.64,2.36,Eredivisie
+2025-04-06,Sparta Rotterdam,Nijmegen,1.78,2.11,Eredivisie
+2025-04-06,Ajax,NAC Breda,1.48,2.7,Eredivisie
+2025-04-11,Nijmegen,Waalwijk,1.6,2.43,Eredivisie
+2025-04-12,For Sittard,Feyenoord,1.78,2.11,Eredivisie
+2025-04-12,Sparta Rotterdam,Heerenveen,1.71,2.23,Eredivisie
+2025-04-12,PSV Eindhoven,Almere City,1.21,4.53,Eredivisie
+2025-04-12,NAC Breda,Go Ahead Eagles,1.72,2.21,Eredivisie
+2025-04-13,Utrecht,Groningen,2.04,1.86,Eredivisie
+2025-04-13,Heracles,AZ Alkmaar,1.82,2.05,Eredivisie
+2025-04-13,Zwolle,Twente,1.79,2.1,Eredivisie
+2025-04-13,Willem II,Ajax,1.63,2.38,Eredivisie
+2025-04-19,Heerenveen,Almere City,1.67,2.3,Eredivisie
+2025-04-20,Utrecht,Ajax,1.61,2.41,Eredivisie
+2025-04-23,Groningen,Heracles,2.28,1.68,Eredivisie
+2025-04-24,AZ Alkmaar,NAC Breda,1.58,2.45,Eredivisie
+2025-04-24,Twente,PSV Eindhoven,1.33,3.44,Eredivisie
+2025-04-25,Waalwijk,Utrecht,1.55,2.55,Eredivisie
+2025-04-25,Feyenoord,Zwolle,1.42,2.94,Eredivisie
+2025-04-27,For Sittard,Willem II,1.88,2.01,Eredivisie
+2025-04-27,Ajax,Sparta Rotterdam,1.59,2.44,Eredivisie
+2025-04-27,Heerenveen,Nijmegen,1.69,2.24,Eredivisie
+2025-04-27,Almere City,Go Ahead Eagles,1.56,2.52,Eredivisie
+2025-05-03,Nijmegen,Willem II,1.75,2.17,Eredivisie
+2025-05-03,Heracles,Feyenoord,1.65,2.32,Eredivisie
+2025-05-03,Groningen,Waalwijk,1.74,2.16,Eredivisie
+2025-05-03,PSV Eindhoven,For Sittard,1.21,4.34,Eredivisie
+2025-05-04,NAC Breda,Zwolle,1.85,2.05,Eredivisie
+2025-05-04,Go Ahead Eagles,AZ Alkmaar,1.58,2.45,Eredivisie
+2025-05-04,Sparta Rotterdam,Twente,1.75,2.16,Eredivisie
+2025-05-09,Willem II,Heracles,1.83,2.06,Eredivisie
+2025-05-10,Waalwijk,Heerenveen,1.51,2.66,Eredivisie
+2025-05-10,For Sittard,NAC Breda,1.95,1.93,Eredivisie
+2025-05-10,Almere City,Sparta Rotterdam,1.68,2.28,Eredivisie
+2025-05-11,Zwolle,Go Ahead Eagles,1.51,2.62,Eredivisie
+2025-05-11,Feyenoord,PSV Eindhoven,1.38,3.05,Eredivisie
+2025-05-11,Twente,Utrecht,1.66,2.29,Eredivisie
+2025-05-11,Ajax,Nijmegen,1.43,2.88,Eredivisie
+2025-05-11,AZ Alkmaar,Groningen,1.88,2.01,Eredivisie
+2025-05-14,Almere City,For Sittard,1.75,2.07,Eredivisie
+2025-05-14,Feyenoord,Waalwijk,1.2,4.54,Eredivisie
+2025-05-14,Go Ahead Eagles,Heerenveen,1.55,2.52,Eredivisie
+2025-05-14,Groningen,Ajax,1.81,2.05,Eredivisie
+2025-05-14,Nijmegen,NAC Breda,1.62,2.28,Eredivisie
+2025-05-14,PSV Eindhoven,Heracles,1.13,5.35,Eredivisie
+2025-05-14,Twente,AZ Alkmaar,1.97,1.9,Eredivisie
+2025-05-14,Utrecht,Sparta Rotterdam,1.56,2.44,Eredivisie
+2025-05-14,Willem II,Zwolle,1.81,2.05,Eredivisie
+2025-05-18,Ajax,Twente,1.39,3.03,Eredivisie
+2025-05-18,AZ Alkmaar,Almere City,1.34,3.25,Eredivisie
+2025-05-18,For Sittard,Utrecht,1.58,2.44,Eredivisie
+2025-05-18,Heerenveen,Feyenoord,1.41,2.95,Eredivisie
+2025-05-18,Heracles,Nijmegen,1.69,2.21,Eredivisie
+2025-05-18,NAC Breda,Willem II,1.7,2.22,Eredivisie
+2025-05-18,Sparta Rotterdam,PSV Eindhoven,1.24,4.09,Eredivisie
+2025-05-18,Waalwijk,Go Ahead Eagles,1.4,3.0,Eredivisie
+2025-05-18,Zwolle,Groningen,1.73,2.15,Eredivisie
