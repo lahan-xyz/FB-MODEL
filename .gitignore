@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+src/data/raw/*.csv
+src/data/processed/*.csv
+src/data/processed/*.parquet
+src/data/*.log
+*.log
+.DS_Store
