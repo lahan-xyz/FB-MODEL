@@ -28,3 +28,7 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Exported weights snapshots -- derived from dc_model.pkl, reproduce on demand.
+# To publish a specific snapshot, use: git add -f models/dc_<ts>.json
+models/*.json
