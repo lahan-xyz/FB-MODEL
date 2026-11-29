@@ -160,20 +160,31 @@ def main():
         cov = g[['home_odds', 'draw_odds', 'away_odds']].notna().all(axis=1).mean()
         print(f'  {lg:<18} {cov*100:5.1f}%  (n={len(g)})')
 
-    # filter
+    # filter -- goals are required; odds are optional
     before = len(m)
     m = m.dropna(subset=['date', 'home_goals', 'away_goals'])
-    m = m[(m['home_odds'] > 1) & (m['draw_odds'] > 1) & (m['away_odds'] > 1)]
-    print(f'\nAfter filter: {len(m)} rows ({before - len(m)} dropped)')
 
-    # market fair probs from CLOSING
-    inv = 1.0 / m[['home_odds', 'draw_odds', 'away_odds']].values
+    # flag which rows have usable 1X2 odds (for downstream betting analyses);
+    # do NOT drop the rest -- Dixon-Coles only needs date/teams/goals
+    has_odds = ((m['home_odds'] > 1) &
+                (m['draw_odds'] > 1) &
+                (m['away_odds'] > 1))
+    m['has_odds'] = has_odds
+
+    # fair probs computed only where odds exist; NaN elsewhere
+    inv = 1.0 / m[['home_odds', 'draw_odds', 'away_odds']].where(has_odds).values
     s = inv.sum(axis=1, keepdims=True)
-    fair = inv / s
+    with np.errstate(invalid='ignore', divide='ignore'):
+        fair = np.where(has_odds.values[:, None], inv / s, np.nan)
     m['mkt_p_home'] = fair[:, 0]
     m['mkt_p_draw'] = fair[:, 1]
     m['mkt_p_away'] = fair[:, 2]
-    m['overround'] = s[:, 0] - 1.0
+    m['overround']  = np.where(has_odds.values, s[:, 0] - 1.0, np.nan)
+
+    n_no_odds = int((~has_odds).sum())
+    print(f'\nAfter filter: {len(m)} rows  '
+          f'(goals-only kept: {n_no_odds}, with odds: {int(has_odds.sum())})')
+
 
     m['season_end_year'] = m['season'].apply(season_end_year)
     m = m.sort_values(['league', 'date']).reset_index(drop=True)
