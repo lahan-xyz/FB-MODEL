@@ -3,8 +3,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-IN = Path('src/data/processed/matches.csv')
-OUT = Path('src/data/processed/features.csv')
+IN = (Path(__file__).resolve().parent / 'data' / 'processed' / 'matches.csv')
+OUT = (Path(__file__).resolve().parent / 'data' / 'processed' / 'features.csv')
 
 ELO_START = 1500.0
 ELO_K = 20.0

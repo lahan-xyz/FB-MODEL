@@ -11,8 +11,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-RAW = Path('src/data/raw')
-OUT = Path('src/data/processed')
+RAW = Path(__file__).resolve().parent / 'data' / 'raw'
+OUT = Path(__file__).resolve().parent / 'data' / 'processed'
 OUT.mkdir(parents=True, exist_ok=True)
 
 CLOSE = (
