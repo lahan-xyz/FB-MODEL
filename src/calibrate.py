@@ -50,6 +50,27 @@ def main():
     hist = pd.read_csv(HIST, parse_dates=["date", "run_iso"])
     matches = pd.read_csv(MATCHES, parse_dates=["date"])
 
+    # Merge in FotMob-sourced recent results (fresher than football-data's
+    # NOR/SWZ feeds). matches.csv wins when both have a fixture; recent
+    # fills gaps where football-data hasn't published yet.
+    recent_path = PROCESSED / "recent_results.csv"
+    if recent_path.exists():
+        recent = pd.read_csv(recent_path, parse_dates=["date"])
+        recent = recent[["league", "date", "home_team", "away_team",
+                         "home_goals", "away_goals"]].copy()
+        before = len(matches)
+        matches = pd.concat(
+            [matches[["league", "date", "home_team", "away_team",
+                      "home_goals", "away_goals"]], recent],
+            ignore_index=True,
+        )
+        matches = matches.dropna(subset=["home_goals", "away_goals"])
+        matches = matches.drop_duplicates(
+            subset=["league", "date", "home_team", "away_team"], keep="first"
+        ).reset_index(drop=True)
+        print(f"Results sources: matches.csv {before} + recent_results.csv "
+              f"{len(recent)} -> {len(matches)} unique")
+
     # Only score predictions whose kickoff was AFTER the prediction was made.
     # Predictions for already-played matches aren't forecasts -- skip them.
     kickoff = hist["date"].copy()
