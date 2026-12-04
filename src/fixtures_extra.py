@@ -1,382 +1,254 @@
 """
-Supplementary fixture source for NOR Eliteserien + SWZ Swiss Super League.
+Supplementary fixture + result source via football-charts.com API.
 
-Neither league lives in football-data.co.uk's main fixtures.csv. This
-module pulls them from date-based public endpoints that require no league
-ID and no auth key:
+Free, no key for 300 req/day per IP. Replaces the previous FotMob +
+Sofascore path, which both broke in December 2026 (FotMob x-mas signature
+requirement, Sofascore Cloudflare + x-requested-with).
 
-  Primary:  Sofascore   GET /sport/football/scheduled-events/{YYYY-MM-DD}
-  Fallback: FotMob      GET /api/data/matches?date=YYYYMMDD
+Public API:
+  fetch_extra_fixtures(days_ahead=14, known_teams=None) -> fixtures DataFrame
+  fetch_results(days_back=14, known_teams=None)         -> results DataFrame
 
-Both return every football match for that date; we filter by tournament
-name and optionally fuzzy-match team names against the fitted model's
-teams_ list so downstream prediction doesn't fall back to neutral priors
-for "Molde FK" when the model knows "Molde".
-
-Run standalone:
-  python fixtures_extra.py               # dump 14 days ahead
-  python fixtures_extra.py --days 7
-  python fixtures_extra.py --dump-teams  # print model team list
+Response shapes differ between endpoints (verified Dec 2026):
+  fixtures: {home_team, away_team, match_date, time, status, ...}
+  results:  {homeTeam, awayTeam, date, time, score: "H:A", ...}
 """
 import argparse
 import json
 import pickle
 import urllib.request
-
-try:
-    from curl_cffi import Session as _CurlSession
-    _CURL_AVAILABLE = True
-except Exception:
-    _CURL_AVAILABLE = False
-from datetime import datetime, timedelta, timezone
-from difflib import get_close_matches
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import pandas as pd
 
-PROCESSED = Path(__file__).parent / "data" / "processed"
+PROCESSED = Path(__file__).resolve().parent / "data" / "processed"
 MODEL_PKL = PROCESSED / "dc_model.pkl"
+BASE_URL = "https://footballcharts-backend.onrender.com/api/v1"
+UA = "Mozilla/5.0 (compatible; FB-MODEL/1.0)"
 
-# Fixture-source tournament name -> canonical league name used in features.csv
-# Sofascore scheduled-events endpoint is 403-locked on many networks
-# even with curl_cffi Chrome impersonation. Flip to True to retry.
-SOFASCORE_ENABLED = False
-
-TARGET_LEAGUES = {
-    "eliteserien":         "Eliteserien",
-    "super league":        "SwissSuperLeague",
-    "swiss super league":  "SwissSuperLeague",
-    "switzerland super league": "SwissSuperLeague",
+# Canonical league name -> football-charts slug (from GET /leagues/)
+LEAGUE_SLUGS = {
+    "Eredivisie":       "holland1",
+    "Eliteserien":      "norway",
+    "SwissSuperLeague": "swiss1",
 }
-
-# Manual alias table for known stubborn names (extend as you see [!] flags)
-TEAM_ALIASES = {
-    "bodø/glimt":            "Bodo/Glimt",
-    "bodo/glimt":            "Bodo/Glimt",
-    "fc basel 1893":         "Basel",
-    "fc basel":              "Basel",
-    "servette fc":           "Servette",
-    "grasshopper club zürich": "Grasshoppers",
-    "grasshopper club zurich": "Grasshoppers",
-    "bsc young boys":        "Young Boys",
-    "bsc young boys ":       "Young Boys",
-    "fc lugano":             "Lugano",
-    "fc luzern":             "Luzern",
-    "fc st. gallen 1879":    "St. Gallen",
-    "fc st gallen":          "St. Gallen",
-    "fc sion":               "Sion",
-    "fc winterthur":         "Winterthur",
-    "fc zurich":             "Zurich",
-    "fc zürich":             "Zurich",
-    "lausanne-sport":        "Lausanne",
-    "lausanne sport":        "Lausanne",
-    "yverdon sport fc":      "Yverdon",
-    "fc vaduz":              "Vaduz",
-    "molde fk":              "Molde",
-    "sk brann":              "Brann",
-    "brann":                 "Brann",
-    "viking fk":             "Viking",
-    "rosenborg bk":          "Rosenborg",
-    "rosenborg":             "Rosenborg",
-    "fk bodø/glimt":         "Bodo/Glimt",
-    "fk bodo/glimt":         "Bodo/Glimt",
-    "tromsø il":             "Tromso",
-    "tromso idrettslag":     "Tromso",
-    "sarpsborg 08 ff":       "Sarpsborg 08",
-    "sarpsborg 08":          "Sarpsborg 08",
-    "strømsgodset if":       "Stromsgodset",
-    "stromsgodset if":       "Stromsgodset",
-    "lillestrøm sk":         "Lillestrom",
-    "lillestrom sk":         "Lillestrom",
-    "odd bk":                "Odd",
-    "odds bk":               "Odd",
-    "haugesund":             "Haugesund",
-    "fk haugesund":          "Haugesund",
-    "sandefjord fotball":    "Sandefjord",
-    "kfum oslo":             "KFUM Oslo",
-    "kfum-kameratene oslo":  "KFUM Oslo",
-    "fredrikstad fk":        "Fredrikstad",
-    "kristiansund bk":       "Kristiansund",
-    "mfk":                   "Molde",
-    "hamarkameratene":       "HamKam",
-    "hamkam":                "HamKam",
-    "ham-kam":               "HamKam",
-}
-
-UA = ("Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36")
-
-SOFASCORE_URL = "https://api.sofascore.com/api/v1/sport/football/scheduled-events/{day}"
-FOTMOB_URL    = "https://www.fotmob.com/api/data/matches?date={yyyymmdd}"
+SLUG_TO_LEAGUE = {v: k for k, v in LEAGUE_SLUGS.items()}
 
 
 # --------------------------------------------------------------- utilities
-_CURL_SESSION = None
-
-
-def _get_session():
-    """Persistent curl_cffi Session — reuses connection pool, cookies, TLS tickets."""
-    global _CURL_SESSION
-    if _CURL_SESSION is None and _CURL_AVAILABLE:
-        _CURL_SESSION = _CurlSession(
-            impersonate="chrome",
-            # dns=["8.8.8.8", "1.1.1.1"],   # uncomment if 403 persists; may break some networks
-        )
-    return _CURL_SESSION
-
-
-def _get_json(url, timeout=15):
-    """Fetch JSON. curl_cffi (Chrome TLS fingerprint) first, urllib fallback."""
-    if _CURL_AVAILABLE:
-        try:
-            sess = _get_session()
-            r = sess.get(url, timeout=timeout, allow_redirects=True)
-            if r.status_code == 200:
-                return r.json()
-            raise RuntimeError("HTTP " + str(r.status_code))
-        except Exception:
-            pass  # fall through to urllib
-
+def _get_json(url, timeout=20):
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
         "Accept": "application/json",
-        "Accept-Language": "en-US,en;q=0.9",
     })
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())
 
 
-def _match_league(name, country=None):
-    """Return canonical league name, gated by country when available.
-
-    country is a 3-letter code ('SUI', 'NOR') or full name ('Switzerland',
-    'Norway') depending on the source. Name-only matching is a last resort
-    because 'super league' alone matches Greek/Indian/Indonesian leagues.
-    """
-    n = (name or "").strip().lower()
-    c = (country or "").strip().lower()
-    if not n:
-        return None
-
-    # Swiss Super League -- require Switzerland
-    if ("switzerland" in c or c == "sui") and ("super league" in n or "superleague" in n):
-        return "SwissSuperLeague"
-    # Norwegian Eliteserien -- require Norway
-    if ("norway" in c or c == "nor") and "eliteserien" in n:
-        return "Eliteserien"
-
-    # Country is present but not a target -> reject
-    if c:
-        return None
-
-    # No country info at all -> name-only fallback (risky, but only path)
-    for needle, mapped in TARGET_LEAGUES.items():
-        if needle in n:
-            return mapped
-    return None
+def _current_season(slug):
+    """norway uses '2026', the split-year leagues use '2026-2027'."""
+    today = date.today()
+    if slug == "norway":
+        return str(today.year)
+    start = today.year if today.month >= 7 else today.year - 1
+    return f"{start}-{start + 1}"
 
 
-def _known_teams_from_model():
+def _known_teams():
     if not MODEL_PKL.exists():
-        return []
+        return [], {}
     try:
         with MODEL_PKL.open("rb") as f:
-            return list(pickle.load(f).teams_)
+            teams = list(pickle.load(f).teams_)
+        return teams, {t.lower(): t for t in teams}
     except Exception:
-        return []
+        return [], {}
 
 
-def _canon_team(name, known, lower_map):
+def _match_team(name, known, lower_map):
     if not name:
         return name
-    low = name.strip().lower()
-    if low in TEAM_ALIASES:
-        return TEAM_ALIASES[low]
     if name in known:
         return name
+    low = name.strip().lower()
     if low in lower_map:
         return lower_map[low]
-    # substring either way
     for k in known:
-        kl = k.lower()
-        if kl in low or low in kl:
+        if k.lower() in low or low in k.lower():
             return k
-    # fuzzy fallback
-    matches = get_close_matches(name, known, n=1, cutoff=0.72)
-    return matches[0] if matches else name
+    from difflib import get_close_matches
+    m = get_close_matches(name, known, n=1, cutoff=0.72)
+    return m[0] if m else name
 
 
-def _normalize_names(df, known):
-    if len(df) == 0 or not known:
-        return df
-    lower_map = {t.lower(): t for t in known}
-    df = df.copy()
-    df["home_team"] = df["home_team"].map(lambda s: _canon_team(s, known, lower_map))
-    df["away_team"] = df["away_team"].map(lambda s: _canon_team(s, known, lower_map))
-    return df
+# ------------------------------------------------------------- fixtures
+def _parse_fixture(m, league, known, lower_map):
+    home = (m.get("home_team") or "").strip()
+    away = (m.get("away_team") or "").strip()
+    if not home or not away:
+        return None
+    # Skip anything not scheduled (live/finished)
+    status = (m.get("status") or "").lower()
+    if status and status not in ("scheduled", "notstarted", "not_started"):
+        return None
+    raw_date = m.get("match_date") or m.get("date") or ""
+    try:
+        dt = pd.to_datetime(raw_date)
+    except Exception:
+        return None
+    return {
+        "div":       league,
+        "league":    league,
+        "home_team": _match_team(home, known, lower_map),
+        "away_team": _match_team(away, known, lower_map),
+        "date":      dt,
+        "time":      (m.get("time") or "")[:5],
+    }
 
 
-# --------------------------------------------------------------- Sofascore
-def _sofascore_day(day):
-    if not SOFASCORE_ENABLED:
-        raise RuntimeError("Sofascore disabled (set SOFASCORE_ENABLED = True to retry)")
-    url = SOFASCORE_URL.format(day=day.isoformat())
-    data = _get_json(url)
-    out = []
-    for ev in (data.get("events") or []):
-        tour = ev.get("tournament") or {}
-        cat  = tour.get("category") or {}
-        league = _match_league(tour.get("name"), cat.get("name"))
-        if not league:
-            continue
-        home = ((ev.get("homeTeam") or {}).get("name") or "").strip()
-        away = ((ev.get("awayTeam") or {}).get("name") or "").strip()
-        if not home or not away:
-            continue
-        ts = ev.get("startTimestamp")
-        if ts:
-            dt = datetime.fromtimestamp(int(ts), tz=timezone.utc).astimezone()
-        else:
-            dt = datetime.combine(day, datetime.min.time())
-        out.append({
-            "div":       league,
-            "league":    league,
-            "home_team": home,
-            "away_team": away,
-            "date":      dt.replace(tzinfo=None),
-            "time":      dt.strftime("%H:%M"),
-        })
-    return out
-
-
-# --------------------------------------------------------------- FotMob
-def _fotmob_day(day):
-    url = FOTMOB_URL.format(yyyymmdd=day.strftime("%Y%m%d"))
-    data = _get_json(url)
-    leagues = data.get("leagues") or []
-    if isinstance(leagues, dict):           # defensive: some versions wrap
-        leagues = leagues.get("leagues") or []
-    out = []
-    for lg in leagues:
-        cc = lg.get("ccode") or lg.get("countryCode") or lg.get("country")
-        league = _match_league(lg.get("name"), cc)
-        if not league:
-            continue
-        for m in (lg.get("matches") or []):
-            home = ((m.get("home") or {}).get("name") or "").strip()
-            away = ((m.get("away") or {}).get("name") or "").strip()
-            if not home or not away:
-                continue
-            status = m.get("status") or {}
-            utc = status.get("utcTime")
-            t_str = ""
-            if utc:
-                try:
-                    dt = datetime.fromisoformat(utc.replace("Z", "+00:00"))
-                    dt = dt.astimezone()
-                    t_str = dt.strftime("%H:%M")
-                except Exception:
-                    t_str = (m.get("time") or "")[:5]
-            else:
-                t_str = (m.get("time") or "")[:5]
-            out.append({
-                "div":       league,
-                "league":    league,
-                "home_team": home,
-                "away_team": away,
-                "date":      day,
-                "time":      t_str,
-            })
-    return out
-
-
-# --------------------------------------------------------------- public API
 def fetch_extra_fixtures(days_ahead=14, known_teams=None):
     """Return DataFrame [div, league, home_team, away_team, date, time]."""
-    start = datetime.now().date()
-    end   = start + timedelta(days=days_ahead)
+    known = known_teams if known_teams is not None else _known_teams()[0]
+    lower_map = {t.lower(): t for t in known}
+
+    today = date.today()
+    horizon = today + timedelta(days=days_ahead)
     rows = []
-    stats = {"sofa_ok": 0, "fotmob_ok": 0, "both_failed": 0}
 
-    d = start
-    while d <= end:
-        day_rows = []
+    for league, slug in LEAGUE_SLUGS.items():
+        url = f"{BASE_URL}/leagues/{slug}/fixtures/"
         try:
-            day_rows = _sofascore_day(d)
-            if day_rows:
-                stats["sofa_ok"] += 1
+            payload = _get_json(url)
         except Exception as e:
-            if SOFASCORE_ENABLED or d == start:
-                print(f"  Sofascore {d}: {type(e).__name__}: {e}"
-                      + ("" if SOFASCORE_ENABLED else "  [skipping rest of run]"))
-            try:
-                day_rows = _fotmob_day(d)
-                if day_rows:
-                    stats["fotmob_ok"] += 1
-            except Exception as e2:
-                stats["both_failed"] += 1
-                print(f"  FotMob    {d}: {type(e2).__name__}: {e2}")
-        rows.extend(day_rows)
-        d += timedelta(days=1)
-
-    print(f"  sources: sofa_days={stats['sofa_ok']} "
-          f"fotmob_days={stats['fotmob_ok']} "
-          f"failed_days={stats['both_failed']}")
+            print(f"  {league}: {type(e).__name__}: {e}")
+            continue
+        matches = payload.get("matches") if isinstance(payload, dict) else payload
+        matches = matches or []
+        kept = 0
+        for m in matches:
+            row = _parse_fixture(m, league, known, lower_map)
+            if row is None:
+                continue
+            if today <= row["date"].date() <= horizon:
+                rows.append(row)
+                kept += 1
+        print(f"  {league}: {kept} upcoming in window")
 
     if not rows:
         return pd.DataFrame(columns=["div", "league", "home_team",
                                      "away_team", "date", "time"])
-
     df = pd.DataFrame(rows)
-    df["date"] = pd.to_datetime(df["date"])          # unify with football-data timestamps
-    df = df.drop_duplicates(subset=["league", "date", "home_team", "away_team"])
-    df = _normalize_names(df, known_teams or _known_teams_from_model())
-    df = df.sort_values(["league", "date", "time"]).reset_index(drop=True)
-    return df
+    df["date"] = pd.to_datetime(df["date"])
+    return df.drop_duplicates(
+        subset=["league", "date", "home_team", "away_team"]
+    ).sort_values(["league", "date"]).reset_index(drop=True)
 
 
-# --------------------------------------------------------------- standalone
+# ------------------------------------------------------------- results
+def _parse_result(m, league, known, lower_map):
+    # Results endpoint uses camelCase and 'score: "H:A"'
+    home = (m.get("homeTeam") or m.get("home_team") or "").strip()
+    away = (m.get("awayTeam") or m.get("away_team") or "").strip()
+    if not home or not away:
+        return None
+
+    raw_date = m.get("date") or m.get("match_date") or ""
+    try:
+        dt = pd.to_datetime(raw_date)
+    except Exception:
+        return None
+
+    score = m.get("score")
+    if not isinstance(score, str) or ":" not in score:
+        return None
+    try:
+        hg, ag = score.split(":")
+        hg, ag = int(hg.strip()), int(ag.strip())
+    except Exception:
+        return None
+
+    return {
+        "date":       dt,
+        "league":     league,
+        "home_team":  _match_team(home, known, lower_map),
+        "away_team":  _match_team(away, known, lower_map),
+        "home_goals": hg,
+        "away_goals": ag,
+        "source":     "football-charts",
+    }
+
+
+def fetch_results(days_back=14, known_teams=None):
+    """Return DataFrame [date, league, home_team, away_team, home_goals,
+    away_goals, source] with finished matches over the last N days."""
+    known = known_teams if known_teams is not None else _known_teams()[0]
+    lower_map = {t.lower(): t for t in known}
+    cutoff = pd.Timestamp(date.today() - timedelta(days=days_back))
+
+    rows = []
+    for league, slug in LEAGUE_SLUGS.items():
+        season = _current_season(slug)
+        url = f"{BASE_URL}/leagues/{slug}/results/?season={season}"
+        try:
+            payload = _get_json(url)
+        except Exception as e:
+            print(f"  {league} ({season}): {type(e).__name__}: {e}")
+            continue
+        matches = payload.get("matches") if isinstance(payload, dict) else payload
+        matches = matches or []
+        kept = 0
+        for m in matches:
+            row = _parse_result(m, league, known, lower_map)
+            if row is None:
+                continue
+            if row["date"] >= cutoff:
+                rows.append(row)
+                kept += 1
+        print(f"  {league}: {kept} results in window (season {season})")
+
+    if not rows:
+        return pd.DataFrame(columns=["date", "league", "home_team",
+                                     "away_team", "home_goals",
+                                     "away_goals", "source"])
+    df = pd.DataFrame(rows)
+    df["date"] = pd.to_datetime(df["date"])
+    return df.drop_duplicates(
+        subset=["league", "date", "home_team", "away_team"], keep="last"
+    ).sort_values(["league", "date"]).reset_index(drop=True)
+
+
+# ------------------------------------------------------------- utilities
+def list_leagues():
+    data = _get_json(f"{BASE_URL}/leagues/")
+    leagues = data.get("leagues") if isinstance(data, dict) else data
+    for lg in leagues or []:
+        country = lg.get("country") or ""
+        name = lg.get("name") or ""
+        key = lg.get("league") or ""
+        seasons = lg.get("seasons") or []
+        print(f"  {country:15s} {name:30s} key={key:12s} seasons={seasons[:2]}")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=14)
-    ap.add_argument("--debug", action="store_true",
-                    help="dump the first 10 FotMob league groups (no 'matches')")
-    ap.add_argument("--dump-teams", action="store_true",
-                    help="print the model's known team list and exit")
+    ap.add_argument("--results", action="store_true")
+    ap.add_argument("--list-leagues", action="store_true")
     args = ap.parse_args()
 
-    if args.debug:
-        print("curl_cffi available: " + str(_CURL_AVAILABLE))
-        from datetime import date
-        url = FOTMOB_URL.format(yyyymmdd=date.today().strftime("%Y%m%d"))
-        print("FotMob raw response debug, " + url)
-        try:
-            data = _get_json(url)
-        except Exception as e:
-            print("  fetch failed: " + type(e).__name__ + ": " + str(e))
-            raise SystemExit(1)
-        lg_list = data.get("leagues") or []
-        print("  " + str(len(lg_list)) + " league groups")
-        for lg in lg_list[:10]:
-            slim = {k: v for k, v in lg.items() if k != "matches"}
-            print("  " + json.dumps(slim))
+    if args.list_leagues:
+        list_leagues()
         raise SystemExit(0)
 
-    if args.dump_teams:
-        teams = _known_teams_from_model()
-        if not teams:
-            print("model pickle not found at " + str(MODEL_PKL)
-                  + " -- run predict_fixtures.py first")
-        else:
-            print(f"{len(teams)} teams known to the model:")
-            for t in teams:
-                print("  " + t)
-        raise SystemExit(0)
-
-    df = fetch_extra_fixtures(days_ahead=args.days)
-    print()
-    if len(df) == 0:
-        print("no extra fixtures found in the next " + str(args.days) + " days")
+    if args.results:
+        df = fetch_results(args.days)
+        print()
+        print(f"Fetched {len(df)} results:")
     else:
+        df = fetch_extra_fixtures(args.days)
+        print()
         print(f"Fetched {len(df)} fixtures:")
+
+    if len(df):
         print(df.to_string(index=False))
