@@ -144,10 +144,31 @@ def main():
     print("=" * 64)
     print("Calibration report")
     print("=" * 64)
+    if n_matched < 15:
+        print()
+        print(f"  [!] Only {n_matched} matched prediction(s) -- every metric below")
+        print("      is noise-dominated. Interpretable signal starts around n=30.")
+        print("      Wait for more fixtures to complete before drawing conclusions.")
     print(f"  history rows:       {n_total}")
     print(f"  matched to results: {n_matched}")
     print(f"  awaiting result:    {len(unmatched)}")
     print()
+    # Single-match outlier check -- one blowout can dominate a small sample
+    per_match_sq = (yh - eh) ** 2 + (ya - ea) ** 2
+    if len(per_match_sq) >= 3:
+        total_sq = per_match_sq.sum()
+        top_idx = per_match_sq.argmax()
+        top_share = per_match_sq[top_idx] / total_sq if total_sq > 0 else 0
+        if top_share > 0.5:
+            m = matched.iloc[top_idx]
+            print(f"  [!] Outlier: {m['home_team']} {int(m['home_goals'])}-"
+                  f"{int(m['away_goals'])} {m['away_team']} "
+                  f"(pred {m['ex_h']:.2f}/{m['ex_a']:.2f}) "
+                  f"accounts for {top_share*100:.0f}% of total error")
+            print(f"      RMSE excluding this match: "
+                  f"{np.sqrt((total_sq - per_match_sq[top_idx]) / max(1, len(per_match_sq)-1)):.3f}")
+            print()
+
     print("Goal prediction:")
     print(f"  Home RMSE  {rmse_h:.3f}    MAE {mae_h:.3f}")
     print(f"  Away RMSE  {rmse_a:.3f}    MAE {mae_a:.3f}")
